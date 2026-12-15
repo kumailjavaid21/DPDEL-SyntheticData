@@ -1,0 +1,62 @@
+{
+  "command": "python experiments/run_campaign_b5b.py",
+  "interpreter": "python",
+  "total_min": 32.593283744653064,
+  "stage_min": {
+    "determinism_test": 5.380250017642975,
+    "stage4": 16.79701697031657,
+    "stage3_eps4": 7.171624747912089
+  },
+  "reductions": [
+    "1: drop OURS-0.5 from Stage 3 -- not applicable (block 5's stage3 hard-codes it at n = 10,000; PI decision)",
+    "2: Stage 3 without n = 50,000 (forecast 51.6 min)",
+    "3: Stage 4 seeds 2-3 only (forecast 44.8 min)"
+  ],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": "...........................................                              [100%]",
+      "returncode": 0,
+      "sec": 97.24535298347473,
+      "block": "5b"
+    },
+    {
+      "checkpoint": "end",
+      "result": "...........................................                              [100%]",
+      "returncode": 0,
+      "sec": 97.28378057479858
+    }
+  ],
+  "s4_seeds_run": [
+    2,
+    3
+  ],
+  "s3_n": [
+    2000,
+    10000
+  ],
+  "determinism": {
+    "release_rows_identical_all_methods": true,
+    "opt_release10_cum_churn_new": 0.45934532797584,
+    "opt_release10_cum_churn_b5": 0.45934532797584,
+    "opt_cum_equal": true,
+    "arem_rows_compared": 540,
+    "arem_picks_identical_all": true,
+    "opt_t10_picks_identical": true,
+    "opt_t10_targets": 30,
+    "final_release_rows_sha256_identical": {
+      "REGEN": true,
+      "OURS-1": true,
+      "AR-lamK": true,
+      "OPT-Sigma": true
+    },
+    "attempt1_minutes": 5.38,
+    "note": "attempt 1 compared in-memory floats with block 5's CSV (15-digit storage): 0.45934532797584005 vs 0.45934532797584"
+  },
+  "exhaustions_total": 0,
+  "couplings": 195,
+  "max_proposals_per_row": 514,
+  "lambda_K": 0.2823756961276789,
+  "engine": "RDA",
+  "iters": 1000
+}

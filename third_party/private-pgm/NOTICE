@@ -1,0 +1,13 @@
+Private-PGM
+Upstream repository: https://github.com/ryan112358/private-pgm
+Commit: 514dea358e91432ea5d5e41b16acb601d8266d99 (2024-11-09)
+License: Apache License 2.0 (see LICENSE in this folder)
+
+Included, unmodified: src/mbi (the package used by dpdel/mst_real.py), setup.py,
+requirements.txt, LICENSE, and mechanisms/mst.py, mechanisms/aim.py,
+mechanisms/mechanism.py and mechanisms/cdp2adp.py (the reference implementations
+that dpdel/mst_real.py and dpdel/aim_real.py follow).
+
+Omitted from this copy: the upstream README, citation file, sample data, examples,
+tests, CI configuration and the other mechanisms. dpdel/privbayes.py follows
+examples/privbayes.py at the same commit; see the upstream repository for that file.

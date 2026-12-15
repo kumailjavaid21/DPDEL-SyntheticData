@@ -1,0 +1,19 @@
+# Versions used to produce the results in this repository (Python 3.11.9).
+numpy==1.26.4
+scipy==1.16.3
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.7
+cycler==0.12.1
+xgboost==3.2.0
+psutil==7.2.1
+tabulate==0.9.0
+pytest==9.1.1
+# needed by the vendored Private-PGM package (third_party/private-pgm/src/mbi)
+networkx==3.6.1
+attrs==25.4.0
+
+# Optional: cvxpy and clarabel are only needed for the STAB-Sigma SDP check in
+# scripts/certify_noise_designs.py (the step is skipped when cvxpy is missing).
+# cvxpy
+# clarabel

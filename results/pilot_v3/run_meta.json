@@ -1,0 +1,187 @@
+{
+  "command": "python experiments/run_pilot_v3.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 87.99244851271311,
+  "stage_min": {
+    "stage2": 2.7101917306582135,
+    "stage1": 65.53454351425171,
+    "stage3": 2.827401022116343,
+    "stage4": 9.416481284300486,
+    "stage5": 5.0713331460952755
+  },
+  "reductions": [
+    "1: Stage 5 at eps=4 only, 2 seeds (forecast 169.9 min before)",
+    "2: Stage 4 real-MST part dropped (forecast 169.9 min before)",
+    "3: Stage 1 with 6 trials per seed (forecast 134.9 min before)",
+    "4: Stage 2 with 60 trials per seed: not applicable (Stage 2 already complete with 100 trials)",
+    "5: OURS-lam* dropped from Stage 1 (forecast 107.6 min before)"
+  ],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    },
+    {
+      "checkpoint": "after-stage2",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    },
+    {
+      "checkpoint": "after-stage1",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    },
+    {
+      "checkpoint": "after-stage3",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    },
+    {
+      "checkpoint": "after-stage4",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    },
+    {
+      "checkpoint": "after-stage5",
+      "result": ".....................                                                    [100%]",
+      "returncode": 0
+    }
+  ],
+  "flags": {
+    "s1_trials": 6,
+    "s1_lamstar": false,
+    "s2_trials": 100,
+    "s3_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s4_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s4_trials": 20,
+    "s4_real": false,
+    "s5_eps": [
+      4.0
+    ],
+    "s5_seeds": [
+      0,
+      1
+    ],
+    "s5_trials": 4,
+    "aim_limit": 300.0,
+    "iters": 300,
+    "sub_iters": null
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "lambda_star": 0.3542486889354093,
+  "notes": [
+    {
+      "lambda_star": 0.3542486889354093,
+      "lambda_star_numeric": 0.3542495815,
+      "lambda_guaranteed": 0.2792407799438735,
+      "lambda_guaranteed_numeric": 0.279242083
+    }
+  ],
+  "stage5": {
+    "status": "NOT RUN",
+    "timing": {
+      "rounds_done": 20,
+      "rho_used_frac": 0.13958333333333323,
+      "sec": 304.28023169981316,
+      "aborted": true,
+      "planned_rounds": 240,
+      "eps": 4.0
+    }
+  },
+  "large": {
+    "name": "census-income",
+    "n": 239428,
+    "d": 41,
+    "dropped": [
+      "V25"
+    ],
+    "meta": {
+      "data_id": 4535,
+      "openml_name": "Census-Income",
+      "version": "1",
+      "query_name": "census-income",
+      "default_target": null,
+      "url": "https://openml.org/data/v1/download/1798107/Census-Income.arff",
+      "file_id": "1798107",
+      "md5_checksum": "0805d7b00e6ef0a54a87cc469b58d2c4",
+      "shape": [
+        299285,
+        42
+      ],
+      "sha256": "206964f5dda328bf8f4810555fd06f41a82108cac0deceb6462207c3c119a83f",
+      "file": "data/raw/census-income.csv",
+      "tried": [
+        {
+          "name": "census-income",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "pgm_commit": "514dea358e91432ea5d5e41b16acb601d8266d99",
+  "datasets": {
+    "adult": {
+      "data_id": 1590,
+      "openml_name": "adult",
+      "version": "2",
+      "target": "class",
+      "shape": [
+        48842,
+        15
+      ],
+      "sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b",
+      "file": "data/raw/adult.csv"
+    },
+    "bank-marketing": {
+      "data_id": 1461,
+      "openml_name": "bank-marketing",
+      "version": "1",
+      "target": "Class",
+      "shape": [
+        45211,
+        17
+      ],
+      "sha256": "21c06550f7e9b1d74355f4e7615f14fc8f7c7bc669dbe6ce7d209ba21be82692",
+      "file": "data/raw/bank-marketing.csv"
+    },
+    "mushroom": {
+      "data_id": 24,
+      "openml_name": "mushroom",
+      "version": "1",
+      "target": "class",
+      "shape": [
+        8124,
+        23
+      ],
+      "sha256": "cb24b977594d8af573da6a9db6cb8febe1a847d4cf547e794411e00bf4b04c66",
+      "file": "data/raw/mushroom.csv"
+    }
+  }
+}

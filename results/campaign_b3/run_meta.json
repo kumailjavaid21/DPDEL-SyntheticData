@@ -1,0 +1,134 @@
+{
+  "command": "python experiments/run_campaign_b3.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 82.50665699243545,
+  "stage_min": {
+    "stage1": 15.144729391733806,
+    "stage2": 19.321319790681205,
+    "stage3": 11.073866375287373,
+    "stage4": 24.56130548318227,
+    "stage5": 10.440479469299316
+  },
+  "reductions": [
+    "1: drop Stage 6 (forecast 105.6 min, at after Stage 1 first dataset)",
+    "2: Stage 4 electricity with seeds 5-14 (forecast 100.1 min, at after Stage 1 first dataset)",
+    "3: Stage 3 with 4 trials per seed (forecast 97.5 min, at after Stage 1 first dataset)",
+    "4: Stage 1 with seeds 0-4 (forecast 94.5 min, at after Stage 1 first dataset)"
+  ],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": ".................................                                        [100%]",
+      "returncode": 0,
+      "sec": 48.30247378349304
+    },
+    {
+      "checkpoint": "end",
+      "result": ".................................                                        [100%]",
+      "returncode": 0,
+      "sec": 53.67534875869751
+    }
+  ],
+  "flags": {
+    "s1_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s1_trials": 3,
+    "s2_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s2_trials": 2,
+    "s3_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s3_trials": 4,
+    "s3_k": 10,
+    "s4_seeds": {
+      "adult": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "bank-marketing": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "electricity": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "census-income": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "s4_trials": {
+      "adult": 2,
+      "bank-marketing": 2,
+      "electricity": 2,
+      "census-income": 1
+    },
+    "s5_requests": 30,
+    "s6": false,
+    "s6_seeds": [
+      2,
+      3
+    ],
+    "s6_trials": 2,
+    "n_decoys": 20,
+    "iters": 1000,
+    "engine": "RDA"
+  },
+  "lambda_star": 0.3542486889354093,
+  "lambda_star_pb": 0.3706018608948037,
+  "pgm_commit": "514dea358e91432ea5d5e41b16acb601d8266d99",
+  "engine": "RDA",
+  "iters": 1000,
+  "state": {
+    "mushroom_fit_probe_sec": 11.355311632156372,
+    "s1_adult_sec": 42.10810089111328,
+    "s1_done": true,
+    "s2_done": true
+  }
+}

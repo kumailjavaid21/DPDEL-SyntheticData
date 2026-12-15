@@ -1,0 +1,48 @@
+section,dataset,eps,method,metric,value,ci90_lo,ci90_hi,k,note
+B4-1 census PB A-REM,census-income,1.0,,pick_rem1,0.5343333333333333,0.5003663922520444,0.5683002744146223,10.0,"rigorous 0.551, gauss 0.541; sound=True; one-sided t -0.98, p=0.824 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,1.0,,pick_rem2_regen,0.5516666666666666,0.5317874014592908,0.5715459318740425,10.0,"rigorous 0.572, gauss 0.557; sound=True; one-sided t -2.06, p=0.965 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,1.0,,pick_rem2_ours,0.5465,0.5191750238611695,0.5738249761388304,10.0,"rigorous 0.571, gauss 0.556; sound=True; one-sided t -1.78, p=0.945 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,1.0,,pick_null,0.48916666666666664,0.4557879937980648,0.5225453395352685,10.0,decoys OK=True (CI = mean +- 2SE)
+B4-1 census PB A-REM,census-income,1.0,,pick_rem1 first target only (block 3 design),0.6699999999999999,0.6089798656989067,0.7310201343010931,10.0,seeds 0-4 only (exactly block 3's 15 trials): 0.687 (CI = mean +- 2SE)
+B4-1 census PB A-REM,census-income,4.0,,pick_rem1,0.5875,0.5419288644527951,0.633071135547205,10.0,"rigorous 0.693, gauss 0.650; sound=True; one-sided t -4.63, p=0.999 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,4.0,,pick_rem2_regen,0.6355000000000001,0.5877440618390799,0.6832559381609202,10.0,"rigorous 0.773, gauss 0.707; sound=True; one-sided t -5.75, p=1.000 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,4.0,,pick_rem2_ours,0.6186666666666667,0.5807053478224133,0.65662798551092,10.0,"rigorous 0.761, gauss 0.699; sound=True; one-sided t -7.49, p=1.000 (CI = mean +- 2SE)"
+B4-1 census PB A-REM,census-income,4.0,,pick_null,0.4793333333333333,0.4577297213810991,0.5009369452855674,10.0,decoys OK=True (CI = mean +- 2SE)
+B4-1 census PB A-REM,census-income,4.0,,pick_rem1 first target only (block 3 design),0.585,0.4759694798646376,0.6940305201353623,10.0,seeds 0-4 only (exactly block 3's 15 trials): 0.550 (CI = mean +- 2SE)
+B4-1 census PB A-REM,census-income,1.0,,READING,,,,,(a) sound and decoys OK
+B4-1 census PB A-REM,census-income,4.0,,READING,,,,,(a) sound and decoys OK
+B4-2 frontier (6 seeds),adult,1.0,REGEN,REGEN: churn / OURS-1,2.6858516706158397,2.5316749777446463,2.894353552309607,6.0,"higher; churn 0.742; worst-person rho realised 2.000 [2.000,2.000], guaranteed 2.000"
+B4-2 frontier (6 seeds),adult,1.0,OURS-0.1,OURS-0.1: churn / OURS-1,0.5073670723894939,0.39639326453014667,0.632549841511787,6.0,"lower; churn 0.140; worst-person rho realised 3.741 [3.639,3.842], guaranteed 3.842"
+B4-2 frontier (6 seeds),adult,1.0,OURS-0.25,OURS-0.25: churn / OURS-1,0.586633529634232,0.5211621153946127,0.6524797774605613,6.0,"lower; churn 0.162; worst-person rho realised 1.816 [1.765,1.857], guaranteed 1.857"
+B4-2 frontier (6 seeds),adult,1.0,OURS-0.354,OURS-0.354: churn / OURS-1,0.6960243279331291,0.6259678697719789,0.7594313175810972,6.0,"lower; churn 0.192; worst-person rho realised 1.500 [1.477,1.533], guaranteed 1.738"
+B4-2 frontier (6 seeds),adult,1.0,OURS-0.5,OURS-0.5: churn / OURS-1,0.7529773160547378,0.6616239887392829,0.8495212151229982,6.0,"lower; churn 0.208; worst-person rho realised 1.578 [1.556,1.619], guaranteed 1.778"
+B4-2 frontier (6 seeds),adult,1.0,OURS-1,OURS-1: churn / OURS-1,1.0,1.0,1.0,6.0,"(reference); churn 0.276; worst-person rho realised 2.000 [2.000,2.000], guaranteed 2.000"
+B4-2 frontier (6 seeds),adult,4.0,REGEN,REGEN: churn / OURS-1,5.490786516853936,4.681505496451486,6.536265506068219,6.0,"higher; churn 0.730; worst-person rho realised 2.000 [2.000,2.000], guaranteed 2.000"
+B4-2 frontier (6 seeds),adult,4.0,OURS-0.1,OURS-0.1: churn / OURS-1,0.6621187800963081,0.46371619355428856,0.8207962198566151,6.0,"lower; churn 0.088; worst-person rho realised 3.791 [3.741,3.842], guaranteed 3.842"
+B4-2 frontier (6 seeds),adult,4.0,OURS-0.25,OURS-0.25: churn / OURS-1,0.7614927768860354,0.5918551307847081,0.9076299694189601,6.0,"lower; churn 0.101; worst-person rho realised 1.839 [1.796,1.857], guaranteed 1.857"
+B4-2 frontier (6 seeds),adult,4.0,OURS-0.354,OURS-0.354: churn / OURS-1,1.0252166934189406,0.8504132567892185,1.1514697267307628,6.0,"inconclusive; churn 0.136; worst-person rho realised 1.492 [1.477,1.514], guaranteed 1.738"
+B4-2 frontier (6 seeds),adult,4.0,OURS-0.5,OURS-0.5: churn / OURS-1,0.8933868378812201,0.6411386167314044,1.1459887374520525,6.0,"inconclusive; churn 0.119; worst-person rho realised 1.566 [1.556,1.587], guaranteed 1.778"
+B4-2 frontier (6 seeds),adult,4.0,OURS-1,OURS-1: churn / OURS-1,1.0,1.0,1.0,6.0,"(reference); churn 0.133; worst-person rho realised 2.000 [2.000,2.000], guaranteed 2.000"
+B4-3 streams (6 seeds),adult,1.0,,(ii) 3x10 lam=1: cumulative churn,0.45793344082443976,0.45205863057071216,0.46380825107816737,6.0,"per-update 0.259+-0.003; REGEN per-batch 0.737 (seeds 1-5); eps rem 2.04 [2.04,2.04] guar 2.04; eps del 1.76 [1.76,1.76] guar 1.76"
+B4-3 streams (6 seeds),adult,1.0,,(iii) 1x30 lam=1: cumulative churn,0.2777664030575248,0.24373987704633662,0.31179292906871303,6.0,"per-update 0.278+-0.017; REGEN per-batch nan (seeds 1-5); eps rem 1.43 [1.43,1.43] guar 1.43; eps del 1.00 [1.00,1.00] guar 1.00"
+B4-3 streams (6 seeds),adult,1.0,,(v) 3x10 lam*: cumulative churn,0.3896808537865022,0.3555879300786754,0.423773777494329,6.0,"per-update 0.205+-0.013; REGEN per-batch nan (seeds 1-5); eps rem 1.60 [1.59,1.61] guar 1.82; eps del 1.58 [1.57,1.59] guar 1.74"
+B4-3 streams (6 seeds),adult,1.0,,(v) - (ii) cumulative churn (paired),-0.06825258703793759,-0.10523777494383946,-0.03126739913203571,6.0,lam* lower
+B4-3 streams (6 seeds),adult,4.0,,(ii) 3x10 lam=1: cumulative churn,0.26700449585818,0.20633539573858634,0.3276735959777736,6.0,"per-update 0.128+-0.020; REGEN per-batch 0.727 (seeds 1-5); eps rem 8.60 [8.60,8.60] guar 8.60; eps del 7.31 [7.31,7.31] guar 7.31"
+B4-3 streams (6 seeds),adult,4.0,,(iii) 1x30 lam=1: cumulative churn,0.10007763246572653,0.0824486983233662,0.11770656660808686,6.0,"per-update 0.100+-0.009; REGEN per-batch nan (seeds 1-5); eps rem 5.83 [5.83,5.83] guar 5.83; eps del 4.00 [4.00,4.00] guar 4.00"
+B4-3 streams (6 seeds),adult,4.0,,(v) 3x10 lam*: cumulative churn,0.2007737653452085,0.13741549558890923,0.26413203510150773,6.0,"per-update 0.095+-0.019; REGEN per-batch nan (seeds 1-5); eps rem 6.53 [6.50,6.58] guar 7.60; eps del 6.52 [6.50,6.55] guar 7.24"
+B4-3 streams (6 seeds),adult,4.0,,(v) - (ii) cumulative churn (paired),-0.06623073051297153,-0.14071146841390886,0.008250007387965816,6.0,inconclusive
+B4-4 PB A-REM gains (eps=4),adult,4.0,REGEN,REGEN gain (rem2 - rem1),0.05683333333333333,0.02427506591850792,0.08939160074815874,10.0,
+B4-4 PB A-REM gains (eps=4),adult,4.0,OURS-lam*PB,OURS-lam*PB gain,0.03833333333333333,0.01653394747202718,0.06013271919463948,10.0,
+B4-4 PB A-REM gains (eps=4),adult,4.0,,reduction (REGEN gain - OURS gain),0.0185,-0.024985512346838965,0.06198551234683897,10.0,inconclusive
+B4-4 PB A-REM gains (eps=4),bank-marketing,4.0,REGEN,REGEN gain (rem2 - rem1),0.043166666666666666,0.021114452500108856,0.06521888083322447,10.0,
+B4-4 PB A-REM gains (eps=4),bank-marketing,4.0,OURS-lam*PB,OURS-lam*PB gain,0.057833333333333334,0.030727731290980165,0.0849389353756865,10.0,
+B4-4 PB A-REM gains (eps=4),bank-marketing,4.0,,reduction (REGEN gain - OURS gain),-0.014666666666666661,-0.050677589601980544,0.02134425626864722,10.0,inconclusive
+B4-4 PB A-REM gains (eps=4),electricity,4.0,REGEN,REGEN gain (rem2 - rem1),0.07083333333333333,0.05595463988749094,0.08571202677917572,10.0,
+B4-4 PB A-REM gains (eps=4),electricity,4.0,OURS-lam*PB,OURS-lam*PB gain,0.042499999999999996,0.016994311505238616,0.06800568849476138,10.0,
+B4-4 PB A-REM gains (eps=4),electricity,4.0,,reduction (REGEN gain - OURS gain),0.02833333333333334,-0.0006900614233784526,0.057356728090045134,10.0,inconclusive
+B4-4 PB A-REM gains (eps=4),mushroom,4.0,REGEN,REGEN gain (rem2 - rem1),0.065,0.04265090428893261,0.08734909571106739,10.0,
+B4-4 PB A-REM gains (eps=4),mushroom,4.0,OURS-lam*PB,OURS-lam*PB gain,0.05166666666666667,0.02441624496257215,0.0789170883707612,10.0,
+B4-4 PB A-REM gains (eps=4),mushroom,4.0,,reduction (REGEN gain - OURS gain),0.013333333333333336,-0.016073459476543196,0.042740126143209864,10.0,inconclusive
+B4-4 PB A-REM gains (eps=4),census-income,4.0,REGEN,REGEN gain (rem2 - rem1),0.048,0.018880994814019163,0.07711900518598083,10.0,
+B4-4 PB A-REM gains (eps=4),census-income,4.0,OURS-lam*PB,OURS-lam*PB gain,0.03116666666666667,0.004118519403135675,0.05821481393019766,10.0,
+B4-4 PB A-REM gains (eps=4),census-income,4.0,,reduction (REGEN gain - OURS gain),0.016833333333333332,-0.031656545279539525,0.06532321194620619,10.0,inconclusive

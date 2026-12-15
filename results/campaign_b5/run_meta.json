@@ -1,0 +1,140 @@
+{
+  "command": "python experiments/run_campaign_b5.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 44.07931502262751,
+  "stage_min": {
+    "opt_sigma_table": 0.004523567358652751,
+    "stage2": 7.443103659152984,
+    "stage1": 8.93458315928777,
+    "stage3": 8.608162220319112,
+    "stage4": 15.694596974054972
+  },
+  "reductions": [
+    "1: skip Stage 5 (forecast 83.0 min, at after Stage 1 first dataset)",
+    "2: Stage 3 without eps = 4 (forecast 77.5 min, at after Stage 1 first dataset)",
+    "3: Stage 1 without census (forecast 71.5 min, at after Stage 1 first dataset)",
+    "4: Stage 4 with seeds 0-1 (forecast 62.1 min, at after Stage 3 eps=1)",
+    "Stage 5 not started (skipped by ladder)"
+  ],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": "...........................................                              [100%]",
+      "returncode": 0,
+      "sec": 102.27102994918823
+    },
+    {
+      "checkpoint": "end",
+      "result": "...........................................                              [100%]",
+      "returncode": 0,
+      "sec": 97.38298630714417
+    }
+  ],
+  "flags": {
+    "s1_seeds": {
+      "adult": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bank-marketing": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "census-income": [
+        0,
+        1,
+        2
+      ]
+    },
+    "s1_census": false,
+    "census_gbm": false,
+    "s1_k": 10,
+    "s2_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s2_trials": 2,
+    "s3_n": [
+      2000,
+      10000,
+      50000
+    ],
+    "s3_kappa": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "s3_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s3_eps4": false,
+    "s4_seeds": [
+      0,
+      1
+    ],
+    "s4_targets": 30,
+    "s4_K": 10,
+    "s5": false,
+    "s5_seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_decoys": 20,
+    "opt_K": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10,
+      15,
+      20,
+      30
+    ]
+  },
+  "lambda_star": 0.3542486889354093,
+  "lambda_K": 0.2823756961276789,
+  "gbm": "xgboost.XGBClassifier",
+  "engine": "RDA",
+  "iters": 1000,
+  "exhaustions_total": 0,
+  "couplings": 380,
+  "max_proposals_per_row": 674,
+  "state": {
+    "domain_report_adult": {
+      "clipped": 28,
+      "to_other": 1185
+    },
+    "fit_adult": 7.222825299948454,
+    "domain_report_bank-marketing": {
+      "clipped": 25,
+      "to_other": 0
+    },
+    "s1_ds_done": "{'bank-marketing', 'adult'}",
+    "s1_adult_cell": 24.125313639640808,
+    "s1_done": true,
+    "s3_eps1_sec": 516.4877321720123,
+    "s3_eps1_done": true,
+    "s3_done": true,
+    "s4_tree": "[(3, 4), (5, 7), (7, 9), (3, 6), (0, 5), (1, 6), (7, 14), (6, 7), (6, 12), (8, 13), (7, 8), (0, 2), (10, 14), (11, 14)]"
+  }
+}

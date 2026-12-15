@@ -1,0 +1,44 @@
+section,eps,method,metric,value,ci90_lo,ci90_hi,k,note
+determinism,,,"OPT-Sigma release-10 cumulative churn, seed 0 eps 1 (b5b vs b5)",0.45934532797584,,,,b5 0.45934532797584; equal=True; t=10 picks identical=True (30 targets); all release rows identical=True; all 540 A-REM picks identical=True
+B5b-4 long horizon (k=4),1.0,AR-lamK,AR-lamK: cumulative churn after 10,0.4318455199242443,0.4287359557750876,0.434008138612341,4.0,"(CI cols = seed range) per-update 0.101 [0.101,0.102]; PFR 0.0039; worst loss 3.541 rho (eps 1.92); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),1.0,OPT-Sigma,OPT-Sigma: cumulative churn after 10,0.4596652419829549,0.4550200905996467,0.466562587976352,4.0,"(CI cols = seed range) per-update 0.119 [0.117,0.120]; PFR 0.0049; worst loss 2.556 rho (eps 1.62); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),1.0,OURS-1,OURS-1: cumulative churn after 10,0.540142809612776,0.5358687584777212,0.5472065108898728,4.0,"(CI cols = seed range) per-update 0.183 [0.180,0.185]; PFR 0.0063; worst loss 11.000 rho (eps 3.48); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),1.0,REGEN,REGEN: cumulative churn after 10,0.7300309676758887,0.726255982391933,0.7333196836690298,4.0,"(CI cols = seed range) per-update 0.730 [0.729,0.732]; PFR 0.0073; worst loss 11.000 rho (eps 3.48); TOST mTV (reference), TSTR (reference)"
+B5b-4 long horizon (k=4),4.0,AR-lamK,AR-lamK: cumulative churn after 10,0.19540347554577325,0.1925370460420239,0.1992680367517211,4.0,"(CI cols = seed range) per-update 0.031 [0.030,0.031]; PFR 0.0023; worst loss 3.541 rho (eps 8.02); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),4.0,OPT-Sigma,OPT-Sigma: cumulative churn after 10,0.2168185191820439,0.2140352673201443,0.2196401607247972,4.0,"(CI cols = seed range) per-update 0.036 [0.035,0.037]; PFR 0.0020; worst loss 2.556 rho (eps 6.68); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),4.0,OURS-1,OURS-1: cumulative churn after 10,0.2875770992757147,0.2841092314385893,0.2898164973255189,4.0,"(CI cols = seed range) per-update 0.056 [0.056,0.057]; PFR 0.0038; worst loss 11.000 rho (eps 15.55); TOST mTV equivalent, TSTR equivalent"
+B5b-4 long horizon (k=4),4.0,REGEN,REGEN: cumulative churn after 10,0.7223146418242776,0.7203695646610191,0.7244900570726589,4.0,"(CI cols = seed range) per-update 0.724 [0.724,0.724]; PFR 0.0059; worst loss 11.000 rho (eps 15.55); TOST mTV (reference), TSTR (reference)"
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,AR-lamK - REGEN,-0.07125,-0.15559215764512424,0.013092157645124239,4.0,inconclusive; seed SE 0.0358
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,OPT-Sigma - REGEN,-0.048333333333333346,-0.12197393219648392,0.02530726552981722,4.0,inconclusive; seed SE 0.0313
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,OPT-Sigma - AR-lamK,0.02291666666666666,-0.11059792146978362,0.15643125480311695,4.0,inconclusive; seed SE 0.0567
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,I pick at t=10,0.6085416666666668,0.59030486271097,0.6267784706223635,4.0,target SE 0.0261; ceilings gauss 0.632 rig 0.669; null control 0.487 (target SE 0.028) (CI = +-2 seed SE)
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,AR pick at t=10,0.5372916666666666,0.47692482897748006,0.5976585043558531,4.0,target SE 0.0272; ceilings gauss 0.566 rig 0.583; null control 0.544 (target SE 0.026) (CI = +-2 seed SE)
+"B5b-4 A-REM t=10 (paired, k=4)",1.0,,OPT pick at t=10,0.5602083333333334,0.49984533034615897,0.6205713363205079,4.0,target SE 0.0258; ceilings gauss 0.565 rig 0.582; null control 0.456 (target SE 0.028) (CI = +-2 seed SE)
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,AR-lamK - REGEN,-0.15291666666666665,-0.22522871627829527,-0.080604617055038,4.0,lower; seed SE 0.0307
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,OPT-Sigma - REGEN,-0.18874999999999997,-0.2732591945345201,-0.10424080546547987,4.0,lower; seed SE 0.0359
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,OPT-Sigma - AR-lamK,-0.035833333333333335,-0.16058276727360574,0.08891610060693908,4.0,inconclusive; seed SE 0.0530
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,I pick at t=10,0.865625,0.8346577607396557,0.8965922392603443,4.0,target SE 0.0174; ceilings gauss 0.900 rig 1.000; null control 0.504 (target SE 0.029) (CI = +-2 seed SE)
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,AR pick at t=10,0.7127083333333334,0.6771221377679908,0.748294528898676,4.0,target SE 0.0243; ceilings gauss 0.735 rig 0.814; null control 0.498 (target SE 0.028) (CI = +-2 seed SE)
+"B5b-4 A-REM t=10 (paired, k=4)",4.0,,OPT pick at t=10,0.676875,0.5909638297910763,0.7627861702089237,4.0,target SE 0.0257; ceilings gauss 0.731 rig 0.808; null control 0.511 (target SE 0.026) (CI = +-2 seed SE)
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=2000 kappa=0.0,1.4807544855083574,1.4645131938125568,1.4984472049689441,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=2000 kappa=0.25,1.6556891444502526,1.608292600707905,1.7064021641118123,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=2000 kappa=0.5,2.002819956616052,1.9025189432725784,2.115748213050496,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=2000 kappa=0.75,2.725244498777506,2.5671812464265296,2.906762967826658,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=2000 kappa=1.0,8.391431353456676,8.019462465245603,8.857581967213122,5.0,
+B5b-3 persistence eps=4,4.0,,OURS-0.5/OURS-1 n=10000 kappa=0.0,0.9975058456742012,0.9941126997476869,1.0011836162591496,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=10000 kappa=0.0,1.4057053780202649,1.4006850381441693,1.41114819551452,5.0,
+B5b-3 persistence eps=4,4.0,,OURS-0.5/OURS-1 n=10000 kappa=0.25,0.9978341584158416,0.9898360767940867,1.0046951622439397,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=10000 kappa=0.25,1.4914741474147413,1.466734006734007,1.5153865047896418,5.0,
+B5b-3 persistence eps=4,4.0,,OURS-0.5/OURS-1 n=10000 kappa=0.5,1.0114359453566502,1.0068426628995233,1.0160830886541916,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=10000 kappa=0.5,1.8000266987051123,1.7593884003984925,1.8467902204557007,5.0,
+B5b-3 persistence eps=4,4.0,,OURS-0.5/OURS-1 n=10000 kappa=0.75,0.9904215807649702,0.9816875437146311,1.0000677598590593,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=10000 kappa=0.75,2.4478399687235286,2.3887538183405024,2.5125353821269716,5.0,
+B5b-3 persistence eps=4,4.0,,OURS-0.5/OURS-1 n=10000 kappa=1.0,0.7131079967023896,0.6759112519809803,0.753436426116838,5.0,
+B5b-3 persistence eps=4,4.0,,REGEN/OURS-1 n=10000 kappa=1.0,28.38499587798851,27.211690363349152,29.443873179091764,5.0,
+B5b-3 persistence eps=4,4.0,,"Spearman(ratio, kappa) n=2000",0.9999999999999999,,,,p=0.0000
+B5b-3 persistence eps=4,4.0,,"Spearman(ratio, kappa) n=10000",0.9999999999999999,,,,p=0.0000
+B5b-3 persistence eps=4,4.0,,OLS log(ratio): intercept,1.7472889557999052,-4.440735990159172,7.935313901758982,10.0,SE 3.7617; p 0.6587; R2 0.696
+B5b-3 persistence eps=4,4.0,,OLS log(ratio): kappa,-3.2082292367797325,-13.313231658921788,6.896773185362322,10.0,SE 6.1429; p 0.6202; R2 0.696
+B5b-3 persistence eps=4,4.0,,OLS log(ratio): log10 n,-0.48366781571335504,-2.171062803055094,1.2037271716283837,10.0,SE 1.0258; p 0.6539; R2 0.696
+B5b-3 persistence eps=4,4.0,,OLS log(ratio): kappa x log10 n,1.452665702304572,-1.3028387733736357,4.20817017798278,10.0,SE 1.6751; p 0.4191; R2 0.696
+B5b-3 persistence eps=4,4.0,,T4: mean |churn - N*TV|/N (OURS-1),0.005735335135986032,,,,"corr(churn, TV) = 0.9993"

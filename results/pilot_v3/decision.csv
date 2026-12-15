@@ -1,0 +1,10 @@
+gate,result,numbers
+G1 pitfall on real MST,PASS,"adult e1: A-SYN 0.945 (1), A-MARG-W 1.000; adult e4: A-SYN 0.892 (1), A-MARG-W 1.000; bank-marketing e1: A-SYN 0.945 (1), A-MARG-W 1.000; bank-marketing e4: A-SYN 0.942 (1), A-MARG-W 1.000"
+G2 fix + sound accounting,FAIL,"OURS-1 A-SYN (2): adult e1 0.498, adult e4 0.480, bank-marketing e1 0.618, bank-marketing e4 0.605; attack <= ceiling+2SE in 60/60 (max pick-(ceil+2SE) +0.000)"
+G3 churn on real MST,PASS,adult e1 0.174 vs 0.764 (x4.4); adult e4 0.067 vs 0.757 (x11.4); bank-marketing e1 0.120 vs 0.712 (x5.9); bank-marketing e4 0.033 vs 0.707 (x21.7)
+G4 utility equivalence (TOST),PASS,16/16 equivalent
+"G5 hidden cost real (REGEN, eps=4)",PASS,"adult: +0.0442 [+0.0255,+0.0629]; bank-marketing: +0.0652 [+0.0466,+0.0838]"
+G6 batching across seeds,PASS,e1: (v) 0.277 vs (i) 0.769; e4: (v) 0.127 vs (i) 0.730
+G7 AIM,NOT RUN,"one AIM run exceeded the 5-min gate: aborted at 304s after 20 of <= 240 rounds, budget used 0.14"
+G8 compute <= 90 min,PASS,87.99 min
+OVERALL,NO-GO,failed: G2; paper scopes to MST-family

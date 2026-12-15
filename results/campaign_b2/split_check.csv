@@ -1,0 +1,10 @@
+dataset,attribute,levels,chi2_p,is_target
+electricity,0,5,0.0001949660942446422,False
+electricity,1,7,0.08487120268608458,False
+electricity,2,8,0.36510888100704986,False
+electricity,3,8,0.9861716681216673,False
+electricity,4,8,0.975541245733039,False
+electricity,5,6,0.2769960423420479,False
+electricity,6,8,0.12217787899595885,False
+electricity,7,8,0.8429643817309431,False
+electricity,8,2,1.0,True

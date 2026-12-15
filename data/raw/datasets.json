@@ -1,0 +1,38 @@
+{
+  "adult": {
+    "data_id": 1590,
+    "openml_name": "adult",
+    "version": "2",
+    "target": "class",
+    "shape": [
+      48842,
+      15
+    ],
+    "sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b",
+    "file": "data/raw/adult.csv"
+  },
+  "bank-marketing": {
+    "data_id": 1461,
+    "openml_name": "bank-marketing",
+    "version": "1",
+    "target": "Class",
+    "shape": [
+      45211,
+      17
+    ],
+    "sha256": "21c06550f7e9b1d74355f4e7615f14fc8f7c7bc669dbe6ce7d209ba21be82692",
+    "file": "data/raw/bank-marketing.csv"
+  },
+  "mushroom": {
+    "data_id": 24,
+    "openml_name": "mushroom",
+    "version": "1",
+    "target": "class",
+    "shape": [
+      8124,
+      23
+    ],
+    "sha256": "cb24b977594d8af573da6a9db6cb8febe1a847d4cf547e794411e00bf4b04c66",
+    "file": "data/raw/mushroom.csv"
+  }
+}

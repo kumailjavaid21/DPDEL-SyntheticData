@@ -1,0 +1,20 @@
+"""SHA-256 of results/pilot_v1, results/pilot_v2, v1/v2 code and data. Usage: v3_hashes.py OUT.json"""
+import hashlib, json, os, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CODE = ["dpdel/__init__.py", "dpdel/env.py", "dpdel/data.py", "dpdel/accounting.py", "dpdel/synth.py",
+        "dpdel/deletion.py", "dpdel/attacks.py", "dpdel/metrics.py", "dpdel/toy.py", "dpdel/v2.py",
+        "dpdel/toy_v2.py", "experiments/download_data.py", "experiments/run_pilot_v1.py",
+        "experiments/report.py", "experiments/run_pilot_v2.py", "experiments/report_v2.py",
+        "tests/conftest.py", "tests/test_data.py", "tests/test_synth.py", "tests/test_deletion.py",
+        "tests/test_toy.py", "tests/test_v2.py", "pytest.ini"]
+def h(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
+def tree(d):
+    out = {}
+    for r, _, fs in os.walk(os.path.join(ROOT, d)):
+        for f in sorted(fs):
+            p = os.path.join(r, f); out[os.path.relpath(p, ROOT).replace(os.sep, "/")] = h(p)
+    return dict(sorted(out.items()))
+res = dict(pilot_v1=tree("results/pilot_v1"), pilot_v2=tree("results/pilot_v2"),
+           code={c: h(os.path.join(ROOT, c)) for c in CODE}, data=tree("data/raw"))
+json.dump(res, open(sys.argv[1], "w"), indent=1)
+print({k: len(v) for k, v in res.items()})

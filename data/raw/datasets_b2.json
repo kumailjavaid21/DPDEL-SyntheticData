@@ -1,0 +1,39 @@
+{
+  "electricity": {
+    "data_id": 151,
+    "openml_name": "electricity",
+    "version": "1",
+    "query_name": "electricity",
+    "default_target": "class",
+    "url": "https://openml.org/data/v1/download/2419/electricity.arff",
+    "file_id": "2419",
+    "md5_checksum": "8ca97867d960ae029ae3a9ac2c923d34",
+    "shape": [
+      45312,
+      9
+    ],
+    "columns": [
+      "date",
+      "day",
+      "period",
+      "nswprice",
+      "nswdemand",
+      "vicprice",
+      "vicdemand",
+      "transfer",
+      "class"
+    ],
+    "sha256": "a9cc4bfefc87deed154561a7e38f3f7d6193e6a9f4173f2f76379fbf0ddf0341",
+    "file": "data/raw/electricity.csv",
+    "tried": [
+      {
+        "name": "default-of-credit-card-clients",
+        "error": "HTTPError: HTTP Error 404: Not Found"
+      },
+      {
+        "name": "electricity",
+        "ok": true
+      }
+    ]
+  }
+}

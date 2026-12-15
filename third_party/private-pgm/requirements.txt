@@ -1,0 +1,6 @@
+attrs
+numpy
+scipy
+pandas
+networkx
+matplotlib

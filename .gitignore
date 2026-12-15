@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# logs
+*.log
+
+# data (only the dataset registries data/raw/datasets*.json are tracked)
+data/raw/*
+!data/raw/datasets*.json
+data/openml_cache/
+data/acs_pums_2024/
+
+# run caches and per-run outputs written by the runners
+results/*/cache/
+
+# tool folders
+.claude/
+.codex/

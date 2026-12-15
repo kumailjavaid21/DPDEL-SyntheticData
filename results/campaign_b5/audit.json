@@ -1,0 +1,126 @@
+{
+  "domain": {
+    "rule": "data.encode is applied to the WHOLE raw table (train + holdout together) before the 80/20 stratified split (random_state 0). Numeric non-target columns: 8 equal-width bins over [min, max] of the whole column (np.linspace), values assigned with searchsorted on the inner edges and clipped to bins 0..7; an extra 'NA' level if the column has any missing value. Other columns (and the target): missing -> 'NA'; if more than 16 distinct values, the 15 most frequent (ties broken by sorted value) are kept and the rest become 'OTHER'; levels are the sorted distinct values. Census drops V25; electricity drops nothing.",
+    "trials": 200,
+    "changed": 0,
+    "redraw_verified": 200,
+    "redraw_mismatched": 0,
+    "redraw_unverifiable": 0,
+    "label": "deletion-invariant",
+    "by_dataset": {
+      "adult": 0,
+      "bank-marketing": 0,
+      "census-income": 0,
+      "electricity": 0,
+      "mushroom": 0
+    }
+  },
+  "coupling": {
+    "cap": "mst_real.couple: one GLOBAL cap max_props = 50,000,000 proposals per update (summed over all replaced rows); on exhaustion it raises RuntimeError('COUPLE: too many proposals'), which would abort the run. There is no per-row cap and no exhaustion counter in blocks 1-4. Every block-1-4 run completed, so no exhaustion occurred.",
+    "smallest_mean_ours1_churn": {
+      "cell": "b3 main table census-income e4",
+      "value": 0.04889653674591105
+    },
+    "N": 239428,
+    "C_per_row": 1000000,
+    "log10_failure_bound_per_update": -21766.857750681582,
+    "couple_v2": "dpdel/couple_v2.py: the same coupling (identical RNG use and output); adds a per-row proposal count from the gaps between accepted proposals, an exhaustion counter (gap > C = 1e6; counted, drawing continues so exactness is kept) and keeps the 5e7 global safeguard."
+  },
+  "privbayes": {
+    "statement": "pb.sigmas(eps, d, n) is called once per (dataset, eps) with n = |D| (the full training split) and the same sg is reused for every release, so the MI sensitivity uses n, not n - |B|, at release 1 and after.",
+    "table": [
+      {
+        "dataset": "adult",
+        "n": 39073,
+        "removed": 1,
+        "sens_n": 0.0005569083402701739,
+        "sens_n_minus_k": 0.0005569212835913359,
+        "rel_change_sensitivity": 2.3241385028960337e-05,
+        "rel_change_em_scale": -2.324084487959066e-05
+      },
+      {
+        "dataset": "adult",
+        "n": 39073,
+        "removed": 10,
+        "sens_n": 0.0005569083402701739,
+        "sens_n_minus_k": 0.0005570378017933491,
+        "rel_change_sensitivity": 0.0002324646872990943,
+        "rel_change_em_scale": -0.00023241066002765987
+      },
+      {
+        "dataset": "bank-marketing",
+        "n": 36168,
+        "removed": 1,
+        "sens_n": 0.0005973668905267569,
+        "sens_n_minus_k": 0.0005973818784611711,
+        "rel_change_sensitivity": 2.50899985450026e-05,
+        "rel_change_em_scale": -2.5089369052766486e-05
+      },
+      {
+        "dataset": "bank-marketing",
+        "n": 36168,
+        "removed": 10,
+        "sens_n": 0.0005973668905267569,
+        "sens_n_minus_k": 0.000597516805274358,
+        "rel_change_sensitivity": 0.0002509592513051384,
+        "rel_change_em_scale": -0.0002508962865609421
+      },
+      {
+        "dataset": "electricity",
+        "n": 36249,
+        "removed": 1,
+        "sens_n": 0.0005961554742480431,
+        "sens_n_minus_k": 0.0005961703986790076,
+        "rel_change_sensitivity": 2.503446099089146e-05,
+        "rel_change_em_scale": -2.5033834282317535e-05
+      },
+      {
+        "dataset": "electricity",
+        "n": 36249,
+        "removed": 10,
+        "sens_n": 0.0005961554742480431,
+        "sens_n_minus_k": 0.0005963047537333741,
+        "rel_change_sensitivity": 0.00025040361412309586,
+        "rel_change_em_scale": -0.0002503409278500346
+      },
+      {
+        "dataset": "census-income",
+        "n": 239428,
+        "removed": 1,
+        "sens_n": 0.00010602653694441809,
+        "sens_n_minus_k": 0.00010602694489037545,
+        "rel_change_sensitivity": 3.847583530669496e-06,
+        "rel_change_em_scale": -3.8475687268446634e-06
+      },
+      {
+        "dataset": "census-income",
+        "n": 239428,
+        "removed": 10,
+        "sens_n": 0.00010602653694441809,
+        "sens_n_minus_k": 0.00010603061655077101,
+        "rel_change_sensitivity": 3.847721967065176e-05,
+        "rel_change_em_scale": -3.847573923121406e-05
+      },
+      {
+        "dataset": "mushroom",
+        "n": 6499,
+        "removed": 1,
+        "sens_n": 0.002796201388948578,
+        "sens_n_minus_k": 0.00279658434340474,
+        "rel_change_sensitivity": 0.00013695524852952445,
+        "rel_change_em_scale": -0.00013693649435786437
+      },
+      {
+        "dataset": "mushroom",
+        "n": 6499,
+        "removed": 10,
+        "sens_n": 0.002796201388948578,
+        "sens_n_minus_k": 0.0028000359161975477,
+        "rel_change_sensitivity": 0.0013713344339663092,
+        "rel_change_em_scale": -0.0013694564511790297
+      }
+    ]
+  },
+  "mst_gauss": "v2.delete_v2 for the coupled methods REFRESHES the selection-score noise across releases: Zsel' = (1-lam_sel) Zsel + sqrt(lam_sel(2-lam_sel)) sigma_sel xi (deletion.refresh); REGEN draws it fresh (release_v2).",
+  "adjacency": "Replace-one throughout. One count table: one record changes two cells by 1, L2 sensitivity sqrt(2) (Delta^2 = 2); sigma is calibrated so that a table's zCDP is Delta^2/(2 sigma^2) = 1/sigma^2. MST-Gauss selection uses noisy pair tables with the same Delta^2 = 2. Real MST's exponential-mechanism selection uses L1 score sensitivity 2 (one record moves |x - x_hat|_1 by at most 2); PrivBayes' MI score uses Zhang et al.'s one-tuple-replaced bound. All match replace-one; add/remove would be sqrt(1) and sensitivity 1."
+}

@@ -1,0 +1,91 @@
+{
+  "command": "python experiments/run_campaign_b1.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 77.7690671245257,
+  "stage_min": {
+    "census_probe": 0.1853326121966044,
+    "stage1": 32.62300624847412,
+    "stage2": 28.789855615297952,
+    "stage3": 14.992798856894176
+  },
+  "reductions": [
+    "1: Stage 1 with 6 trials per seed (forecast 90.6 min, at after Stage 1 first seed)",
+    "2: Stage 2 without OURS-0.5 (forecast 81.1 min, at after Stage 1 first seed)"
+  ],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": ".........................                                                [100%]",
+      "returncode": 0,
+      "sec": 30.4775710105896
+    },
+    {
+      "checkpoint": "end",
+      "result": ".........................                                                [100%]",
+      "returncode": 0,
+      "sec": 36.377525329589844
+    }
+  ],
+  "flags": {
+    "s1_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s1_trials": 6,
+    "s1_k": 10,
+    "n_decoys": 20,
+    "s2_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s2_trials": 4,
+    "s2_ours05": false,
+    "s3_eps": [
+      1.0,
+      4.0
+    ],
+    "s3_seeds": [
+      0,
+      1,
+      2
+    ],
+    "s3_trials": 3,
+    "iters": 300,
+    "iters_hi": 1000,
+    "iters_ref": 4000
+  },
+  "pgm_commit": "514dea358e91432ea5d5e41b16acb601d8266d99",
+  "census": {
+    "n": 239428,
+    "d": 41,
+    "dropped": [
+      "V25"
+    ]
+  },
+  "split_min_p": 0.011758790747958638,
+  "state": {
+    "census_fit": 9.566499471664429,
+    "census_trial_overhead": 15.214444861126443,
+    "s1_seeds_done": 40,
+    "s1_first_seed": 58.94934153556824,
+    "s1_first_trials": 8,
+    "adult_fit": 2.9697067737579346,
+    "s1_done": true,
+    "s2_seeds_done": 10,
+    "s2_done": true
+  }
+}

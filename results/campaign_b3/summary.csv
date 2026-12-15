@@ -1,0 +1,131 @@
+section,dataset,eps,method,metric,value,ci90_lo,ci90_hi,k,note
+B3-1 PrivBayes,adult,1.0,,churn ratio REGEN/OURS-1,1.2594492529978123,1.245833976869545,1.2737227211221187,10,"REGEN 0.844 vs 0.670; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,adult,1.0,,churn ratio REGEN/OURS-lam*PB,1.2461218484113246,1.2336283624436872,1.2614612021720784,10,"REGEN 0.844 vs 0.677; TOST mTV inconclusive, TSTR inconclusive"
+B3-1 PrivBayes,adult,1.0,,pitfall SUBTRACT pick_syn1,0.925,0.879627054675755,0.9703729453242451,10,
+B3-1 PrivBayes,adult,1.0,,pitfall SUBTRACT pick_syn2,0.8741666666666668,0.8360992175921558,0.9122341157411777,10,
+B3-1 PrivBayes,adult,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,10,
+B3-1 PrivBayes,adult,4.0,,churn ratio REGEN/OURS-1,1.6966310305922288,1.67647899350069,1.7161374812418533,10,"REGEN 0.761 vs 0.448; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,adult,4.0,,churn ratio REGEN/OURS-lam*PB,1.7887663258571889,1.7280599970629122,1.8623520330015575,10,"REGEN 0.761 vs 0.425; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,adult,4.0,,pitfall SUBTRACT pick_syn1,0.9366666666666665,0.8792739261167059,0.9940594072166272,10,
+B3-1 PrivBayes,adult,4.0,,pitfall SUBTRACT pick_syn2,0.8724999999999999,0.8198749310153599,0.92512506898464,10,
+B3-1 PrivBayes,adult,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,10,
+B3-1 PrivBayes,bank-marketing,1.0,,churn ratio REGEN/OURS-1,1.444672510331499,1.4321845572488543,1.4632551032025944,5,"REGEN 0.777 vs 0.538; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,bank-marketing,1.0,,churn ratio REGEN/OURS-lam*PB,1.4704817512137953,1.461042560832319,1.4807004494249234,5,"REGEN 0.777 vs 0.528; TOST mTV inconclusive, TSTR equivalent"
+B3-1 PrivBayes,bank-marketing,1.0,,pitfall SUBTRACT pick_syn1,0.9966666666666667,0.9895605107122446,1.003772822621089,5,
+B3-1 PrivBayes,bank-marketing,1.0,,pitfall SUBTRACT pick_syn2,0.9633333333333333,0.9332893328920109,0.9933773337746556,5,
+B3-1 PrivBayes,bank-marketing,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,bank-marketing,4.0,,churn ratio REGEN/OURS-1,2.235100727889829,2.2193913119892206,2.251677692068875,5,"REGEN 0.697 vs 0.312; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,bank-marketing,4.0,,churn ratio REGEN/OURS-lam*PB,2.190530829856282,2.1587493719453708,2.225349373161775,5,"REGEN 0.697 vs 0.318; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,bank-marketing,4.0,,pitfall SUBTRACT pick_syn1,0.8366666666666667,0.7322279299408185,0.9411054033925148,5,
+B3-1 PrivBayes,bank-marketing,4.0,,pitfall SUBTRACT pick_syn2,0.805,0.7082479186391653,0.9017520813608348,5,
+B3-1 PrivBayes,bank-marketing,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,electricity,1.0,,churn ratio REGEN/OURS-1,1.3578855137211354,1.327205399967927,1.401274297009226,5,"REGEN 0.490 vs 0.361; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,electricity,1.0,,churn ratio REGEN/OURS-lam*PB,1.4658150443499829,1.4035521362767969,1.5287241920673007,5,"REGEN 0.490 vs 0.334; TOST mTV inconclusive, TSTR equivalent"
+B3-1 PrivBayes,electricity,1.0,,pitfall SUBTRACT pick_syn1,0.89,0.840256908319045,0.939743091680955,5,
+B3-1 PrivBayes,electricity,1.0,,pitfall SUBTRACT pick_syn2,0.8700000000000001,0.8024447835838011,0.9375552164161991,5,
+B3-1 PrivBayes,electricity,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,electricity,4.0,,churn ratio REGEN/OURS-1,2.0691020630084433,1.839505737292845,2.398763352960701,5,"REGEN 0.371 vs 0.179; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,electricity,4.0,,churn ratio REGEN/OURS-lam*PB,1.9835957553525245,1.8870140801958983,2.0857738468700036,5,"REGEN 0.371 vs 0.187; TOST mTV equivalent, TSTR inconclusive"
+B3-1 PrivBayes,electricity,4.0,,pitfall SUBTRACT pick_syn1,0.89,0.7462868897717925,1.0337131102282076,5,
+B3-1 PrivBayes,electricity,4.0,,pitfall SUBTRACT pick_syn2,0.8616666666666667,0.7258340244616499,0.9974993088716835,5,
+B3-1 PrivBayes,electricity,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,census-income,1.0,,churn ratio REGEN/OURS-1,1.1998895315512481,1.1900025018309606,1.209967704248805,5,"REGEN 0.801 vs 0.668; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,census-income,1.0,,churn ratio REGEN/OURS-lam*PB,1.2161669415844731,1.1877376112241516,1.24639365270799,5,"REGEN 0.801 vs 0.659; TOST mTV inconclusive, TSTR equivalent"
+B3-1 PrivBayes,census-income,1.0,,pitfall SUBTRACT pick_syn1,0.99,0.9757876880911557,1.0042123119088444,5,
+B3-1 PrivBayes,census-income,1.0,,pitfall SUBTRACT pick_syn2,0.7983333333333333,0.6539628948836733,0.9427037717829934,5,
+B3-1 PrivBayes,census-income,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,census-income,4.0,,churn ratio REGEN/OURS-1,1.5949273245754494,1.5643355900447158,1.6281410189855536,5,"REGEN 0.757 vs 0.475; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,census-income,4.0,,churn ratio REGEN/OURS-lam*PB,1.5610148689623184,1.5193858239600069,1.6172349506679982,5,"REGEN 0.757 vs 0.485; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,census-income,4.0,,pitfall SUBTRACT pick_syn1,0.9266666666666667,0.8541978109102024,0.9991355224231311,5,
+B3-1 PrivBayes,census-income,4.0,,pitfall SUBTRACT pick_syn2,0.8166666666666668,0.700035833464921,0.9332974998684125,5,
+B3-1 PrivBayes,census-income,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,mushroom,1.0,,churn ratio REGEN/OURS-1,1.0320815348230477,1.0297702170877236,1.034581397079935,5,"REGEN 0.998 vs 0.967; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,mushroom,1.0,,churn ratio REGEN/OURS-lam*PB,1.0329688992675936,1.031262249059802,1.034908951667801,5,"REGEN 0.998 vs 0.966; TOST mTV inconclusive, TSTR inconclusive"
+B3-1 PrivBayes,mushroom,1.0,,pitfall SUBTRACT pick_syn1,0.9,0.8144305509831775,0.9855694490168225,5,
+B3-1 PrivBayes,mushroom,1.0,,pitfall SUBTRACT pick_syn2,0.8116666666666668,0.6586778788098044,0.9646554545235291,5,
+B3-1 PrivBayes,mushroom,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1 PrivBayes,mushroom,4.0,,churn ratio REGEN/OURS-1,1.190200479518441,1.1750521999446555,1.205775846460257,5,"REGEN 0.957 vs 0.804; TOST mTV equivalent, TSTR equivalent"
+B3-1 PrivBayes,mushroom,4.0,,churn ratio REGEN/OURS-lam*PB,1.1914616553256137,1.1845344715880943,1.1989197530864197,5,"REGEN 0.957 vs 0.803; TOST mTV inconclusive, TSTR equivalent"
+B3-1 PrivBayes,mushroom,4.0,,pitfall SUBTRACT pick_syn1,0.8233333333333335,0.7309533059258453,0.9157133607408217,5,
+B3-1 PrivBayes,mushroom,4.0,,pitfall SUBTRACT pick_syn2,0.78,0.6908892576759817,0.8691107423240183,5,
+B3-1 PrivBayes,mushroom,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,5,
+B3-1/2 soundness,,,,PrivBayes: cases pick <= rigorous + 2SE,195.0,,,200,
+B3-1/2 soundness,,,,PrivBayes: cases pick > Gaussian reference,43.0,,,200,adult e1 REGEN pick_syn1 0.543>0.541; adult e1 REGEN pick_marg_w 0.592>0.541; adult e1 OURS-1 pick_marg_w 0.592>0.541; adult e1 OURS-lam*PB pick_marg_w 0.585>0.541; adult e1 OURS-lam*PB pick_rem2 0.578>0.557; bank-marketing e1 REGEN pick_rem2 0.587>0.557; bank-marketing e1 OURS-1 pick_rem2 0.587>0.557; bank-marketing e4 REGEN pick_marg_w 0.683>0.650; bank-marketing e4 OURS-1 pick_marg_w 0.683>0.650; bank-marketing e4 OURS-lam*PB pick_marg_w 0.687>0.656; electricity e1 OURS-1 pick_syn1 0.550>0.541; electricity e1 OURS-lam*PB pick_syn1 0.563>0.543; electricity e4 REGEN pick_marg_w 0.730>0.650; electricity e4 OURS-1 pick_marg_w 0.730>0.650; electricity e4 OURS-lam*PB pick_marg_w 0.743>0.660; census-income e1 REGEN pick_marg_w 0.573>0.541; census-income e1 REGEN pick_rem1 0.687>0.541; census-income e1 REGEN pick_rem2 0.650>0.557; census-income e1 OURS-1 pick_syn2 0.547>0.541; census-income e1 OURS-1 pick_marg_w 0.573>0.541; census-income e1 OURS-1 pick_rem1 0.687>0.541; census-income e1 OURS-1 pick_rem2 0.650>0.557; census-income e1 SUBTRACT pick_rem1 0.687>0.541; census-income e1 SUBTRACT pick_rem2 0.687>0.541; census-income e1 OURS-lam*PB pick_marg_w 0.587>0.542; census-income e1 OURS-lam*PB pick_rem1 0.687>0.541; census-income e1 OURS-lam*PB pick_rem2 0.713>0.556; census-income e4 REGEN pick_rem2 0.717>0.707; census-income e4 OURS-1 pick_rem2 0.717>0.707; mushroom e1 REGEN pick_syn2 0.593>0.541; mushroom e1 REGEN pick_marg_w 0.570>0.541; mushroom e1 REGEN pick_rem1 0.570>0.541; mushroom e1 OURS-1 pick_syn2 0.648>0.541; mushroom e1 OURS-1 pick_marg_w 0.570>0.541; mushroom e1 OURS-1 pick_rem1 0.570>0.541; mushroom e1 SUBTRACT pick_rem1 0.570>0.541; mushroom e1 SUBTRACT pick_rem2 0.570>0.541; mushroom e1 OURS-lam*PB pick_syn2 0.588>0.541; mushroom e1 OURS-lam*PB pick_marg_w 0.560>0.541; mushroom e1 OURS-lam*PB pick_rem1 0.570>0.541; mushroom e1 OURS-lam*PB pick_rem2 0.567>0.557; mushroom e4 REGEN pick_rem2 0.730>0.707; mushroom e4 OURS-1 pick_rem2 0.730>0.707
+B3-1/2 soundness,,,,real MST: cases pick <= rigorous + 2SE,18.0,,,18,
+B3-1/2 soundness,,,,real MST: cases pick > Gaussian reference,2.0,,,18,mushroom e1 REGEN pick_marg_w 0.672>0.541; mushroom e1 OURS-1 pick_marg_w 0.672>0.541
+B3-1 PrivBayes A-REM,adult,4.0,REGEN,"REGEN gain two-vs-one release, eps=4",0.046666666666666676,-0.009998633321963678,0.10333196665529704,10,
+B3-1 PrivBayes A-REM,adult,4.0,OURS-lam*PB,"OURS-lam*PB gain, eps=4",0.035,-0.022148264563644007,0.09214826456364401,10,
+B3-1 PrivBayes A-REM,adult,4.0,OURS-lam*PB,reduction of REGEN's gain by OURS-lam*PB,0.011666666666666659,-0.07735419960228491,0.10068753293561823,10,
+B3-1 PrivBayes A-REM,bank-marketing,4.0,REGEN,"REGEN gain two-vs-one release, eps=4",0.07666666666666666,-0.03261575417075212,0.18594908750408545,5,
+B3-1 PrivBayes A-REM,bank-marketing,4.0,OURS-lam*PB,"OURS-lam*PB gain, eps=4",0.05,-0.15441781209373928,0.2544178120937393,5,
+B3-1 PrivBayes A-REM,bank-marketing,4.0,OURS-lam*PB,reduction of REGEN's gain by OURS-lam*PB,0.026666666666666672,-0.121799282270457,0.17513261560379034,5,
+B3-1 PrivBayes A-REM,electricity,4.0,REGEN,"REGEN gain two-vs-one release, eps=4",0.013333333333333312,-0.05982902009756977,0.08649568676423638,5,
+B3-1 PrivBayes A-REM,electricity,4.0,OURS-lam*PB,"OURS-lam*PB gain, eps=4",0.046666666666666634,-0.06591601656921543,0.1592493499025487,5,
+B3-1 PrivBayes A-REM,electricity,4.0,OURS-lam*PB,reduction of REGEN's gain by OURS-lam*PB,-0.033333333333333326,-0.21761446848195082,0.15094780181528417,5,
+B3-1 PrivBayes A-REM,census-income,4.0,REGEN,"REGEN gain two-vs-one release, eps=4",0.16666666666666666,-0.020671875688492686,0.354005209021826,5,
+B3-1 PrivBayes A-REM,census-income,4.0,OURS-lam*PB,"OURS-lam*PB gain, eps=4",0.08333333333333333,-0.12656908985748394,0.29323575652415057,5,
+B3-1 PrivBayes A-REM,census-income,4.0,OURS-lam*PB,reduction of REGEN's gain by OURS-lam*PB,0.08333333333333333,-0.19553236332152074,0.36219902998818737,5,
+B3-1 PrivBayes A-REM,mushroom,4.0,REGEN,"REGEN gain two-vs-one release, eps=4",0.10000000000000002,0.003345829355452204,0.19665417064454782,5,
+B3-1 PrivBayes A-REM,mushroom,4.0,OURS-lam*PB,"OURS-lam*PB gain, eps=4",-0.046666666666666676,-0.09864371646750157,0.00531038313416822,5,
+B3-1 PrivBayes A-REM,mushroom,4.0,OURS-lam*PB,reduction of REGEN's gain by OURS-lam*PB,0.14666666666666667,0.08076688737586035,0.21256644595747298,5,
+B3-2 mushroom MST,mushroom,1.0,,churn ratio REGEN/OURS-1,1.3666528587664235,1.3438315824648606,1.3904254629529589,10,"REGEN 0.990 vs OURS-1 0.724; TOST mTV equivalent, TSTR equivalent; edges shared 0.686; fit 11.4s"
+B3-2 mushroom MST,mushroom,1.0,,pitfall SUBTRACT pick_syn1,0.9425000000000001,0.9126825525058988,0.9723174474941014,10,
+B3-2 mushroom MST,mushroom,1.0,,pitfall SUBTRACT pick_syn2,0.7775000000000001,0.6300337517915587,0.9249662482084414,10,
+B3-2 mushroom MST,mushroom,1.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,10,
+B3-2 mushroom MST,mushroom,4.0,,churn ratio REGEN/OURS-1,2.5818192817245063,2.3238987131822975,2.8757084055874205,10,"REGEN 0.985 vs OURS-1 0.382; TOST mTV equivalent, TSTR equivalent; edges shared 0.861; fit 11.6s"
+B3-2 mushroom MST,mushroom,4.0,,pitfall SUBTRACT pick_syn1,0.875,0.8162322811866511,0.9337677188133489,10,
+B3-2 mushroom MST,mushroom,4.0,,pitfall SUBTRACT pick_syn2,0.83625,0.7646442806676885,0.9078557193323116,10,
+B3-2 mushroom MST,mushroom,4.0,,pitfall SUBTRACT pick_marg_w,1.0,1.0,1.0,10,
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-1 - REGEN A-SYN score 1,0.032,0.002669397466400311,0.06133060253359969,10,"inconclusive; block 1 MD-300: +0.0300 [+0.0022,+0.0578] inconclusive"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-1 - REGEN A-SYN score 2,0.01756249999999999,-0.0060445444346149645,0.041169544434614944,10,"no material extra leak; block 1 MD-300: +0.0120 [-0.0146,+0.0386] no material extra leak"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-1 - REGEN A-DROP-P,0.05237499999999999,0.01753639185144963,0.08721360814855035,10,"inconclusive; block 1 MD-300: +0.0575 [+0.0172,+0.0978] inconclusive"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-1 - REGEN pooled (mean of 3),0.03397916666666666,0.007511676113982787,0.060446657219350525,10,inconclusive
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-lam* - REGEN A-SYN score 1,0.039124999999999986,0.009415258103362176,0.0688347418966378,10,"inconclusive; block 1 MD-300: +0.0457 [+0.0151,+0.0764] inconclusive"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-lam* - REGEN A-SYN score 2,-0.0030625000000000123,-0.024487279697074368,0.01836227969707434,10,"no material extra leak; block 1 MD-300: +0.0130 [-0.0106,+0.0366] no material extra leak"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-lam* - REGEN A-DROP-P,0.04262500000000001,0.0025646635934555365,0.08268533640654449,10,"inconclusive; block 1 MD-300: +0.0520 [+0.0170,+0.0870] inconclusive"
+"B3-3 T6 (adult eps=4, RDA-1000)",adult,4.0,,OURS-lam* - REGEN pooled (mean of 3),0.026229166666666665,0.001981470392908753,0.050476862940424576,10,inconclusive
+B3-3 T6 absolute picks,adult,4.0,REGEN,pick_syn1,0.4891249999999999,0.4484811632444116,0.5297688367555883,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,REGEN,pick_syn2,0.5227499999999999,0.4998620721742336,0.5456379278257663,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,REGEN,pick_adrop,0.47300000000000003,0.4390351549916394,0.5069648450083606,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,OURS-1,pick_syn1,0.521125,0.49680684844228906,0.5454431515577108,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,OURS-1,pick_syn2,0.5403125,0.5175350460108656,0.5630899539891343,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,OURS-1,pick_adrop,0.5253749999999999,0.4949569800561451,0.5557930199438548,10,"ceil rig 0.693, gauss 0.650"
+B3-3 T6 absolute picks,adult,4.0,OURS-lam*,pick_syn1,0.52825,0.5025809638293733,0.5539190361706267,10,"ceil rig 0.733, gauss 0.680"
+B3-3 T6 absolute picks,adult,4.0,OURS-lam*,pick_syn2,0.5196875000000001,0.49804005095978343,0.5413349490402167,10,"ceil rig 0.733, gauss 0.680"
+B3-3 T6 absolute picks,adult,4.0,OURS-lam*,pick_adrop,0.515625,0.48937603875622654,0.5418739612437735,10,"ceil rig 0.733, gauss 0.680"
+B3-4 main table (10 seeds),adult,1.0,,churn ratio REGEN/OURS-1 (ratio of means),2.86318657822243,2.7203547939496766,3.013113414884097,10,"REGEN 0.737, OURS-1 0.257; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),adult,4.0,,churn ratio REGEN/OURS-1 (ratio of means),4.849880514550109,4.413865526574212,5.333326642027612,10,"REGEN 0.732, OURS-1 0.151; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),bank-marketing,1.0,,churn ratio REGEN/OURS-1 (ratio of means),3.809844300109264,3.6959878866128872,3.9194167714337906,10,"REGEN 0.694, OURS-1 0.182; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),bank-marketing,4.0,,churn ratio REGEN/OURS-1 (ratio of means),11.634992634852358,11.384656243128523,11.872805126875551,10,"REGEN 0.688, OURS-1 0.059; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),electricity,1.0,,churn ratio REGEN/OURS-1 (ratio of means),2.8123013232793683,2.583748002491492,3.0990433500712613,15,"REGEN 0.385, OURS-1 0.137; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),electricity,4.0,,churn ratio REGEN/OURS-1 (ratio of means),5.945921586300139,4.445620383353886,9.06383038279387,15,"REGEN 0.364, OURS-1 0.061; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),census-income,1.0,,churn ratio REGEN/OURS-1 (ratio of means),4.812062250396894,4.624353731046498,5.015336083417013,10,"REGEN 0.732, OURS-1 0.152; TOST mTV equivalent, TSTR equivalent"
+B3-4 main table (10 seeds),census-income,4.0,,churn ratio REGEN/OURS-1 (ratio of means),14.88408842421759,12.928115240506747,17.129880483222006,10,"REGEN 0.728, OURS-1 0.049; TOST mTV equivalent, TSTR equivalent"
+"B3-5 stream (adult, real MST)",,1.0,,(i) 30 singles lam=1,0.7190387223914212,,,30,mean update churn 0.270; eps worst remaining 6.10 (guar 6.10); eps worst deleted 5.99 (guar 5.99)
+"B3-5 stream (adult, real MST)",,1.0,,(ii) 3x10 lam=1,0.4556087323727382,,,3,mean update churn 0.258; eps worst remaining 2.04 (guar 2.04); eps worst deleted 1.76 (guar 1.76)
+"B3-5 stream (adult, real MST)",,1.0,,(iii) 1x30 lam=1,0.2990044276098584,,,1,mean update churn 0.299; eps worst remaining 1.43 (guar 1.43); eps worst deleted 1.00 (guar 1.00)
+"B3-5 stream (adult, real MST)",,1.0,,(iv) REGEN per request,0.7274332659381159,,,30,mean update churn 0.738; eps worst remaining 6.10 (guar 6.10); eps worst deleted 5.99 (guar 5.99)
+"B3-5 stream (adult, real MST)",,1.0,,(v) 3x10 lam*,0.4030404627236199,,,3,mean update churn 0.200; eps worst remaining 1.61 (guar 1.82); eps worst deleted 1.57 (guar 1.74)
+"B3-5 stream (adult, real MST)",,4.0,,(i) 30 singles lam=1,0.6903488342333581,,,30,mean update churn 0.161; eps worst remaining 29.84 (guar 29.84); eps worst deleted 29.21 (guar 29.21)
+"B3-5 stream (adult, real MST)",,4.0,,(ii) 3x10 lam=1,0.3812351239986692,,,3,mean update churn 0.217; eps worst remaining 8.60 (guar 8.60); eps worst deleted 7.31 (guar 7.31)
+"B3-5 stream (adult, real MST)",,4.0,,(iii) 1x30 lam=1,0.1163719192281115,,,1,mean update churn 0.116; eps worst remaining 5.83 (guar 5.83); eps worst deleted 4.00 (guar 4.00)
+"B3-5 stream (adult, real MST)",,4.0,,(iv) REGEN per request,0.7386174596268523,,,30,mean update churn 0.733; eps worst remaining 29.84 (guar 29.84); eps worst deleted 29.21 (guar 29.21)
+"B3-5 stream (adult, real MST)",,4.0,,(v) 3x10 lam*,0.1580631126353235,,,3,mean update churn 0.064; eps worst remaining 6.52 (guar 7.60); eps worst deleted 6.52 (guar 7.24)
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,REGEN,REGEN: churn / OURS-1 churn,2.6020609318996417,2.4708791208791214,2.75,2,"churn 0.743; worst-person rho realised 2.000, guaranteed 2.000"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,OURS-0.1,OURS-0.1: churn / OURS-1 churn,0.49081541218638,0.4797548605240912,0.5032888465204958,2,"churn 0.140; worst-person rho realised 3.741, guaranteed 3.842"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,OURS-0.25,OURS-0.25: churn / OURS-1 churn,0.6864471326164873,0.652144899904671,0.7168639053254436,2,"churn 0.196; worst-person rho realised 1.796, guaranteed 1.857"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,OURS-0.354,OURS-0.354: churn / OURS-1 churn,0.7559363799283153,0.7499577345731191,0.7626787416587226,2,"churn 0.216; worst-person rho realised 1.519, guaranteed 1.738"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,OURS-0.5,OURS-0.5: churn / OURS-1 churn,0.7830421146953405,0.7569315300084531,0.8124880838894182,2,"churn 0.224; worst-person rho realised 1.583, guaranteed 1.778"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,1.0,OURS-1,OURS-1: churn / OURS-1 churn,1.0,1.0,1.0,2,"churn 0.286; worst-person rho realised 2.000, guaranteed 2.000"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,REGEN,REGEN: churn / OURS-1 churn,5.012076132137387,3.774636827640361,7.509177340551959,2,"churn 0.733; worst-person rho realised 2.000, guaranteed 2.000"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,OURS-0.1,OURS-0.1: churn / OURS-1 churn,0.749507766353095,0.5773141423478136,0.834838371940845,2,"churn 0.110; worst-person rho realised 3.766, guaranteed 3.842"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,OURS-0.25,OURS-0.25: churn / OURS-1 churn,0.8725880551301681,0.6949689687046076,0.9606072503599005,2,"churn 0.128; worst-person rho realised 1.827, guaranteed 1.857"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,OURS-0.354,OURS-0.354: churn / OURS-1 churn,0.8563990374097564,0.46137594084246564,1.0521528595733538,2,"churn 0.125; worst-person rho realised 1.496, guaranteed 1.738"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,OURS-0.5,OURS-0.5: churn / OURS-1 churn,0.7809232115510825,0.5044236101941098,0.9179426776599919,2,"churn 0.114; worst-person rho realised 1.563, guaranteed 1.778"
+"B3-6 frontier (2 seeds, Stage 6 dropped)",adult,4.0,OURS-1,OURS-1: churn / OURS-1 churn,1.0,1.0,1.0,2,"churn 0.146; worst-person rho realised 2.000, guaranteed 2.000"
+TOST counts,,,,PrivBayes marg_tv,14.0,,,20,"equivalent:14, inconclusive:6"
+TOST counts,,,,PrivBayes tstr_acc,17.0,,,20,"equivalent:17, inconclusive:3"
+TOST counts,,,,mushroom real MST marg_tv,2.0,,,2,equivalent:2
+TOST counts,,,,mushroom real MST tstr_acc,2.0,,,2,equivalent:2
+TOST counts,,,,main table 10 seeds marg_tv,8.0,,,8,equivalent:8
+TOST counts,,,,main table 10 seeds tstr_acc,8.0,,,8,equivalent:8

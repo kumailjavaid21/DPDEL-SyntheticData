@@ -1,0 +1,180 @@
+{
+  "command": "python experiments/run_campaign_b2.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 39.07974684238434,
+  "stage_min": {
+    "stage3": 0.3534964124361674,
+    "stage1": 11.591780122121175,
+    "stage2": 19.367689196268717,
+    "stage4": 5.999576016267141
+  },
+  "reductions": [],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": "............................                                             [100%]",
+      "returncode": 0,
+      "sec": 54.406463861465454
+    },
+    {
+      "checkpoint": "end",
+      "result": "............................                                             [100%]",
+      "returncode": 0,
+      "sec": 47.073930978775024
+    }
+  ],
+  "flags": {
+    "engine": "RDA",
+    "iters": 1000,
+    "s1_eps": [
+      1.0,
+      4.0
+    ],
+    "s1_seeds": [
+      0,
+      1
+    ],
+    "s1_trials": 2,
+    "s1_iters": 4000,
+    "s2_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "s2_trials": {
+      "adult": 2,
+      "bank-marketing": 2,
+      "new": 2,
+      "census-income": 1
+    },
+    "s3_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s3_trials": 100,
+    "n_decoys": 20,
+    "s4_eps": [
+      1.0,
+      4.0
+    ],
+    "s4_seeds": [
+      0,
+      1
+    ],
+    "s4_trials": 2,
+    "s4_lams": [
+      0.1,
+      0.25,
+      0.3542486889354093,
+      0.5,
+      1.0
+    ]
+  },
+  "engine_decision": {
+    "adopted": "RDA",
+    "rows": [
+      {
+        "engine": "IG",
+        "sec": 7.132143699952091,
+        "tv": 0.004918311130274297,
+        "tv_max": 0.005363569694771005
+      },
+      {
+        "engine": "MD",
+        "sec": 12.60548076662235,
+        "tv": 0.015581693436766469,
+        "tv_max": 0.016543705542454715
+      },
+      {
+        "engine": "RDA",
+        "sec": 6.853531300012643,
+        "tv": 0.0049389105620654935,
+        "tv_max": 0.005367909169787885
+      }
+    ],
+    "IG": {
+      "tv_ok_all_sets": true,
+      "speedup": 1.767418226122817,
+      "qualifies": true
+    },
+    "RDA": {
+      "tv_ok_all_sets": true,
+      "speedup": 1.839267994092198,
+      "qualifies": true
+    },
+    "minutes": 3.8295024275779723
+  },
+  "pgm_commit": "514dea358e91432ea5d5e41b16acb601d8266d99",
+  "new_dataset": {
+    "name": "electricity",
+    "n": 36249,
+    "d": 9,
+    "meta": {
+      "data_id": 151,
+      "openml_name": "electricity",
+      "version": "1",
+      "query_name": "electricity",
+      "default_target": "class",
+      "url": "https://openml.org/data/v1/download/2419/electricity.arff",
+      "file_id": "2419",
+      "md5_checksum": "8ca97867d960ae029ae3a9ac2c923d34",
+      "shape": [
+        45312,
+        9
+      ],
+      "columns": [
+        "date",
+        "day",
+        "period",
+        "nswprice",
+        "nswdemand",
+        "vicprice",
+        "vicdemand",
+        "transfer",
+        "class"
+      ],
+      "sha256": "a9cc4bfefc87deed154561a7e38f3f7d6193e6a9f4173f2f76379fbf0ddf0341",
+      "file": "data/raw/electricity.csv",
+      "tried": [
+        {
+          "name": "default-of-credit-card-clients",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "name": "electricity",
+          "ok": true
+        }
+      ]
+    },
+    "cols": [
+      "date",
+      "day",
+      "period",
+      "nswprice",
+      "nswdemand",
+      "vicprice",
+      "vicdemand",
+      "transfer",
+      "class"
+    ]
+  },
+  "lambda_star": 0.3542486889354093,
+  "state": {
+    "fit4000": 48.52535589993931,
+    "fit1000_adult": 6.838853400200605,
+    "s2_first": true
+  }
+}

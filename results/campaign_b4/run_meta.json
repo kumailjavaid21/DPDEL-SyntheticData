@@ -1,0 +1,79 @@
+{
+  "command": "python experiments/run_campaign_b4.py",
+  "interpreter": "python",
+  "python": "3.11.9",
+  "priority": "0x4000",
+  "smoke": false,
+  "total_min": 32.0822928349177,
+  "stage_min": {
+    "stage1": 1.7022292613983154,
+    "stage2": 13.568879059950511,
+    "stage3": 12.495311077435812,
+    "stage4": 0.07610930204391479
+  },
+  "reductions": [],
+  "tests": [
+    {
+      "checkpoint": "start",
+      "result": "....................................                                     [100%]",
+      "returncode": 0,
+      "sec": 126.633047580719
+    },
+    {
+      "checkpoint": "end",
+      "result": "....................................                                     [100%]",
+      "returncode": 0,
+      "sec": 122.94870138168335
+    }
+  ],
+  "flags": {
+    "s1_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s1_trials": 3,
+    "tpt": 10,
+    "s2_seeds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "s2_trials": 2,
+    "s3_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "s3_requests": 30,
+    "s4": true,
+    "s4_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "s4_trials": 3
+  },
+  "lambda_star": 0.3542486889354093,
+  "lambda_star_pb": 0.3706018608948037,
+  "engine": "RDA",
+  "iters": 1000,
+  "pgm_commit": "514dea358e91432ea5d5e41b16acb601d8266d99"
+}

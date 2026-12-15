@@ -1,0 +1,212 @@
+section,dataset,eps_total,method,metric,value,ci90_lo,ci90_hi,k,note
+B6-A budget-matched,adult,2.0,REGEN,mean per-update churn,0.7378735529223078,0.7369564661019118,0.7389399329460241,3.0,cum@10 0.740; margTV 0.0168; TV3 0.0748; TSTR 0.7920; PFR 0.0095; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,OURS-1,mean per-update churn,0.2694017181514942,0.2690118496148235,0.26964911831699634,3.0,cum@10 0.634; margTV 0.0167; TV3 0.0748; TSTR 0.7921; PFR 0.0083; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,TREE-IND,mean per-update churn,0.7297221440210203,0.7286975660942339,0.7307885240447367,3.0,cum@10 0.734; margTV 0.0133; TV3 0.0726; TSTR 0.7924; PFR 0.0072; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,TREE-COUPLE,mean per-update churn,0.16452366937100638,0.16190208072070225,0.16605072556496808,3.0,cum@10 0.532; margTV 0.0131; TV3 0.0728; TSTR 0.7925; PFR 0.0059; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,NSR-COUPLE,mean per-update churn,0.10575248039993514,0.10398740818467996,0.10740153046860998,3.0,cum@10 0.433; margTV 0.0108; TV3 0.0716; TSTR 0.7931; PFR 0.0039; c 2.785; eps_m 1.179; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,AR-COUPLE,mean per-update churn,0.0979960586594323,0.09624292990044271,0.10096741995751539,3.0,cum@10 0.429; margTV 0.0117; TV3 0.0719; TSTR 0.7927; PFR 0.0040; c 3.541; eps_m 1.043; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,OPT-COUPLE,mean per-update churn,0.10006312969740395,0.09844649758145005,0.10214982212781201,3.0,cum@10 0.421; margTV 0.0105; TV3 0.0714; TSTR 0.7927; PFR 0.0039; c 2.556; eps_m 1.232; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,adult,2.0,STAB-COUPLE,mean per-update churn,0.08184679958027277,0.08079236301282214,0.08384818160878352,3.0,cum@10 0.391; margTV 0.0112; TV3 0.0717; TSTR 0.7931; PFR 0.0035; c 3.067; eps_m 1.122; pred disp 1.160 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,REGEN,mean per-update churn,0.7257876282855169,0.725309036930873,0.726163847157884,3.0,cum@10 0.726; margTV 0.0085; TV3 0.0701; TSTR 0.7929; PFR 0.0065; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,OURS-1,mean per-update churn,0.09585562067582898,0.09384741381516647,0.09754306042535762,3.0,cum@10 0.392; margTV 0.0084; TV3 0.0698; TSTR 0.7930; PFR 0.0037; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,TREE-IND,mean per-update churn,0.7242469224272515,0.724008906405958,0.7244619046400327,3.0,cum@10 0.724; margTV 0.0076; TV3 0.0697; TSTR 0.7929; PFR 0.0069; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,TREE-COUPLE,mean per-update churn,0.05356640135131672,0.05238399918102008,0.05449799094003529,3.0,cum@10 0.282; margTV 0.0077; TV3 0.0695; TSTR 0.7927; PFR 0.0030; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,NSR-COUPLE,mean per-update churn,0.032571511444390355,0.03186343510864273,0.03334783610165581,3.0,cum@10 0.204; margTV 0.0070; TV3 0.0693; TSTR 0.7930; PFR 0.0023; c 2.785; eps_m 4.542; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,AR-COUPLE,mean per-update churn,0.03045666658135621,0.0297647992219691,0.03099070969723332,3.0,cum@10 0.197; margTV 0.0073; TV3 0.0694; TSTR 0.7928; PFR 0.0024; c 3.541; eps_m 3.990; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,OPT-COUPLE,mean per-update churn,0.03048993763809618,0.02974432472551375,0.031157064980933107,3.0,cum@10 0.194; margTV 0.0071; TV3 0.0693; TSTR 0.7928; PFR 0.0022; c 2.556; eps_m 4.758; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,adult,8.0,STAB-COUPLE,mean per-update churn,0.02509149540603481,0.024630819235789362,0.02574667929260611,3.0,cum@10 0.172; margTV 0.0073; TV3 0.0693; TSTR 0.7929; PFR 0.0021; c 3.067; eps_m 4.311; pred disp 1.160 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,REGEN,mean per-update churn,0.696415800339158,0.6952554744525548,0.6983687237336873,3.0,cum@10 0.696; margTV 0.0143; TV3 0.0382; TSTR 0.8841; PFR 0.0212; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,OURS-1,mean per-update churn,0.22572439725724391,0.22342955098429548,0.22706812652068123,3.0,cum@10 0.572; margTV 0.0142; TV3 0.0385; TSTR 0.8843; PFR 0.0191; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,TREE-IND,mean per-update churn,0.6898943817739438,0.6882133377571333,0.6913017031630171,3.0,cum@10 0.693; margTV 0.0113; TV3 0.0368; TSTR 0.8840; PFR 0.0166; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,TREE-COUPLE,mean per-update churn,0.13833314900833146,0.13707420924574204,0.139963503649635,3.0,cum@10 0.471; margTV 0.0111; TV3 0.0370; TSTR 0.8847; PFR 0.0109; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,NSR-COUPLE,mean per-update churn,0.0888529455135294,0.0878207255032072,0.08970084052200836,3.0,cum@10 0.378; margTV 0.0092; TV3 0.0361; TSTR 0.8849; PFR 0.0079; c 2.785; eps_m 1.179; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,AR-COUPLE,mean per-update churn,0.0820476664454766,0.08183200619332001,0.08245410307454097,3.0,cum@10 0.373; margTV 0.0099; TV3 0.0364; TSTR 0.8849; PFR 0.0070; c 3.541; eps_m 1.043; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,OPT-COUPLE,mean per-update churn,0.08455909459559091,0.08428721521787211,0.08502820172528197,3.0,cum@10 0.367; margTV 0.0090; TV3 0.0361; TSTR 0.8850; PFR 0.0074; c 2.556; eps_m 1.232; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,2.0,STAB-COUPLE,mean per-update churn,0.06938822531888222,0.0689449236894492,0.06968867507188671,3.0,cum@10 0.340; margTV 0.0095; TV3 0.0362; TSTR 0.8849; PFR 0.0068; c 3.067; eps_m 1.122; pred disp 1.160 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,REGEN,mean per-update churn,0.6876751087517512,0.6875248838752489,0.687862198628622,3.0,cum@10 0.687; margTV 0.0075; TV3 0.0356; TSTR 0.8848; PFR 0.0076; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,OURS-1,mean per-update churn,0.08086245668362453,0.08005419155054186,0.08188177394381771,3.0,cum@10 0.341; margTV 0.0076; TV3 0.0364; TSTR 0.8849; PFR 0.0048; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,TREE-IND,mean per-update churn,0.6863995797389958,0.6862447467374475,0.6865654722406547,3.0,cum@10 0.687; margTV 0.0068; TV3 0.0354; TSTR 0.8848; PFR 0.0068; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,TREE-COUPLE,mean per-update churn,0.046604733466047286,0.04583886308338857,0.04771897810218974,3.0,cum@10 0.245; margTV 0.0068; TV3 0.0356; TSTR 0.8854; PFR 0.0032; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,NSR-COUPLE,mean per-update churn,0.028478212784782086,0.028193430656934283,0.028674518911745123,3.0,cum@10 0.175; margTV 0.0064; TV3 0.0356; TSTR 0.8851; PFR 0.0020; c 2.785; eps_m 4.542; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,AR-COUPLE,mean per-update churn,0.02667827914178275,0.026194426011944223,0.02693264764432643,3.0,cum@10 0.169; margTV 0.0066; TV3 0.0357; TSTR 0.8852; PFR 0.0018; c 3.541; eps_m 3.990; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,OPT-COUPLE,mean per-update churn,0.026796247142962415,0.026434970139349652,0.02708471577084709,3.0,cum@10 0.167; margTV 0.0062; TV3 0.0356; TSTR 0.8849; PFR 0.0020; c 2.556; eps_m 4.758; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,bank-marketing,8.0,STAB-COUPLE,mean per-update churn,0.021965088844650843,0.02161579296615789,0.02227383322273829,3.0,cum@10 0.147; margTV 0.0065; TV3 0.0355; TSTR 0.8850; PFR 0.0016; c 3.067; eps_m 4.311; pred disp 1.160 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,REGEN,mean per-update churn,0.7335977830496015,0.7334751992248192,0.7337203668743839,2.0,cum@10 0.734; margTV 0.0051; TV3 0.0642; TSTR 0.9437; PFR 0.0008; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,OURS-1,mean per-update churn,0.1763580283007835,0.17533037071687518,0.1773856858846918,2.0,cum@10 0.517; margTV 0.0050; TV3 0.0642; TSTR 0.9437; PFR 0.0008; c 11.000; eps_m 0.586; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,TREE-IND,mean per-update churn,0.730006097866582,0.729681574419032,0.730330621314132,2.0,cum@10 0.731; margTV 0.0041; TV3 0.0638; TSTR 0.9438; PFR 0.0005; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,TREE-COUPLE,mean per-update churn,0.09924904355380319,0.09878877992548904,0.09970930718211735,2.0,cum@10 0.404; margTV 0.0041; TV3 0.0638; TSTR 0.9438; PFR 0.0005; c 5.326; eps_m 0.847; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,NSR-COUPLE,mean per-update churn,0.05881141721101954,0.05872370817114116,0.058899126250897924,2.0,cum@10 0.308; margTV 0.0035; TV3 0.0635; TSTR 0.9438; PFR 0.0003; c 2.785; eps_m 1.179; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,AR-COUPLE,mean per-update churn,0.055604398817180906,0.055440048782932606,0.055768748851429205,2.0,cum@10 0.302; margTV 0.0037; TV3 0.0636; TSTR 0.9438; PFR 0.0003; c 3.541; eps_m 1.043; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,OPT-COUPLE,mean per-update churn,0.05492590674440746,0.054783483970128756,0.05506832951868616,2.0,cum@10 0.297; margTV 0.0034; TV3 0.0635; TSTR 0.9439; PFR 0.0003; c 2.556; eps_m 1.232; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,census-income,2.0,STAB-COUPLE,mean per-update churn,0.04566049083649361,0.04559408256344284,0.045726899109544375,2.0,cum@10 0.270; margTV 0.0035; TV3 0.0637; TSTR 0.9438; PFR 0.0003; c 3.067; eps_m 1.122; pred disp 1.160 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,REGEN,mean per-update churn,0.7278864627361878,0.7276655194881133,0.7281074059842625,2.0,cum@10 0.729; margTV 0.0030; TV3 0.0633; TSTR 0.9439; PFR 0.0003; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,OURS-1,mean per-update churn,0.049510082362965,0.049407755149773566,0.049612409576156445,2.0,cum@10 0.276; margTV 0.0032; TV3 0.0633; TSTR 0.9440; PFR 0.0003; c 11.000; eps_m 2.191; pred disp 4.690 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,TREE-IND,mean per-update churn,0.7276156088678016,0.7274245284594951,0.727806689276108,2.0,cum@10 0.728; margTV 0.0029; TV3 0.0632; TSTR 0.9439; PFR 0.0002; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,TREE-COUPLE,mean per-update churn,0.02688094124329649,0.026851078403528378,0.0269108040830646,2.0,cum@10 0.186; margTV 0.0031; TV3 0.0632; TSTR 0.9439; PFR 0.0002; c 5.326; eps_m 3.209; pred disp 2.544 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,NSR-COUPLE,mean per-update churn,0.016002514325809812,0.01594968007083545,0.01605534858078417,2.0,cum@10 0.126; margTV 0.0030; TV3 0.0632; TSTR 0.9439; PFR 0.0001; c 2.785; eps_m 4.542; pred disp 1.512 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,AR-COUPLE,mean per-update churn,0.014959820906493764,0.01481155086288985,0.01510809095009768,2.0,cum@10 0.120; margTV 0.0030; TV3 0.0632; TSTR 0.9439; PFR 0.0001; c 3.541; eps_m 3.990; pred disp 1.414 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,OPT-COUPLE,mean per-update churn,0.014987386604741249,0.014915966386554588,0.01505880682292791,2.0,cum@10 0.120; margTV 0.0030; TV3 0.0632; TSTR 0.9439; PFR 0.0001; c 2.556; eps_m 4.758; pred disp 1.418 (CI cols = seed range)
+B6-A budget-matched,census-income,8.0,STAB-COUPLE,mean per-update churn,0.012283442203919295,0.01214352540220855,0.01242335900563004,2.0,cum@10 0.102; margTV 0.0030; TV3 0.0632; TSTR 0.9439; PFR 0.0001; c 3.067; eps_m 4.311; pred disp 1.160 (CI cols = seed range)
+B6-A pooled contrasts,pooled,2.0,,OURS-1 / REGEN per-update churn,0.3145224503796278,0.27974423450586333,0.3536243453508316,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,TREE-IND / REGEN per-update churn,0.9911188443285146,0.9893282665567208,0.9929126628535198,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,TREE-COUPLE / REGEN per-update churn,0.18843591736336038,0.16353041156099465,0.21713450491333924,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,NSR-COUPLE / REGEN per-update churn,0.11865134711369398,0.10048233985469324,0.14010563639593374,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,AR-COUPLE / REGEN per-update churn,0.11035280045414456,0.09404324603088443,0.12949085747288003,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,OPT-COUPLE / REGEN per-update churn,0.11214454194120417,0.0945516855017223,0.1330108312767562,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,STAB-COUPLE / REGEN per-update churn,0.09221124507528584,0.07810510620398772,0.10886501704673827,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,TREE-COUPLE / OURS-1 per-update churn,0.5991175419621674,0.5833997623929177,0.6152587851844947,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,NSR-COUPLE / OURS-1 per-update churn,0.3772428549074387,0.3583511214676167,0.39713053218831695,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,AR-COUPLE / OURS-1 per-update churn,0.3508582624895266,0.3353403816459034,0.36709423348589254,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,OPT-COUPLE / OURS-1 per-update churn,0.35655496708055656,0.3369794072095658,0.37726769597750026,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,STAB-COUPLE / OURS-1 per-update churn,0.29317857902985023,0.27825206075148434,0.30890581356279717,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,STAB-COUPLE / AR-COUPLE per-update churn,0.8356040326643349,0.8284969976875605,0.8427720333975359,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,STAB-COUPLE / OPT-COUPLE per-update churn,0.8222535263787596,0.8176739356841246,0.8268587662350165,8.0,lower
+B6-A pooled contrasts,pooled,2.0,,TREE-COUPLE / TREE-IND per-update churn,0.19012444213087903,0.16471109868491243,0.21945882083348078,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,OURS-1 / REGEN per-update churn,0.10710722644814798,0.08845652842626574,0.12969034803324292,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,TREE-IND / REGEN per-update churn,0.9984151391805057,0.997843718170921,0.9989868874176555,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,TREE-COUPLE / REGEN per-update churn,0.060113558911784284,0.04904804903210102,0.0736755087378807,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,NSR-COUPLE / REGEN per-update churn,0.036427733885014864,0.029514586394787646,0.044960135244578876,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,AR-COUPLE / REGEN per-update churn,0.0340832846073967,0.027605303483967756,0.04208141708362179,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,OPT-COUPLE / REGEN per-update churn,0.034169662350907286,0.0276715729461076,0.0421936919686109,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,STAB-COUPLE / REGEN per-update churn,0.028048888063403304,0.022695370831942657,0.03466522434989382,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,TREE-COUPLE / OURS-1 per-update churn,0.56124652747764,0.5517261220175892,0.570931213939635,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,NSR-COUPLE / OURS-1 per-update churn,0.34010528601121076,0.3320176884594944,0.348389888832321,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,AR-COUPLE / OURS-1 per-update churn,0.31821648022878163,0.3103471514069114,0.3262853479728749,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,OPT-COUPLE / OURS-1 per-update churn,0.3190229406925151,0.310938653106849,0.32731741670317993,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,STAB-COUPLE / OURS-1 per-update churn,0.2618767098500319,0.25506061118228357,0.2688749581677522,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,STAB-COUPLE / AR-COUPLE per-update churn,0.8229514375300605,0.8189571582289348,0.8269651980298973,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,STAB-COUPLE / OPT-COUPLE per-update churn,0.8208710924724294,0.8172864628933939,0.8244714442857148,8.0,lower
+B6-A pooled contrasts,pooled,8.0,,TREE-COUPLE / TREE-IND per-update churn,0.06020898176797001,0.04910146016474347,0.07382919924118074,8.0,lower
+B6-A pooled utility,pooled,2.0,,OURS-1 - REGEN marg_tv,-0.00012023234107323179,-0.00020922868255791546,-3.123599958854812e-05,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,OURS-1 - REGEN tstr_acc,0.0001365244668381782,3.1632935069663055e-05,0.00024141599860669335,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-IND - REGEN marg_tv,-0.0027099206043471047,-0.0034526940016477194,-0.00196714720704649,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-IND - REGEN tstr_acc,0.00015194929999233497,-3.1834106903125384e-05,0.0003357327068877953,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-COUPLE - REGEN marg_tv,-0.0028580561815230786,-0.0036690252036478375,-0.0020470871593983196,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-COUPLE - REGEN tstr_acc,0.0004609710557262475,0.00022154725278354068,0.0007003948586689543,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,NSR-COUPLE - REGEN marg_tv,-0.004573063050125868,-0.0058580193536999685,-0.003288106746551768,8.0,lower
+B6-A pooled utility,pooled,2.0,,NSR-COUPLE - REGEN tstr_acc,0.0007382563310716211,0.0004214187561842606,0.0010550939059589817,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,AR-COUPLE - REGEN marg_tv,-0.0039095574747705876,-0.005003870289682872,-0.002815244659858303,8.0,lower
+B6-A pooled utility,pooled,2.0,,AR-COUPLE - REGEN tstr_acc,0.0006067381405523709,0.00031472882336787015,0.0008987474577368715,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,OPT-COUPLE - REGEN marg_tv,-0.004756437971787202,-0.006095179866955148,-0.003417696076619255,8.0,lower
+B6-A pooled utility,pooled,2.0,,OPT-COUPLE - REGEN tstr_acc,0.0006576271041806997,0.00036743297402787106,0.0009478212343335283,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,STAB-COUPLE - REGEN marg_tv,-0.004311984630863353,-0.005503222953544263,-0.0031207463081824437,8.0,lower
+B6-A pooled utility,pooled,2.0,,STAB-COUPLE - REGEN tstr_acc,0.0007228088788595738,0.0003728699829183067,0.0010727477748008409,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,REGEN - OPT-COUPLE marg_tv,0.004756437971787202,0.003417696076619255,0.006095179866955148,8.0,higher
+B6-A pooled utility,pooled,2.0,,REGEN - OPT-COUPLE tstr_acc,-0.0006576271041806997,-0.0009478212343335283,-0.00036743297402787106,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,OURS-1 - OPT-COUPLE marg_tv,0.00463620563071397,0.003327689042946821,0.005944722218481118,8.0,higher
+B6-A pooled utility,pooled,2.0,,OURS-1 - OPT-COUPLE tstr_acc,-0.0005211026373425215,-0.0007859702269306604,-0.0002562350477543826,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-IND - OPT-COUPLE marg_tv,0.002046517367440097,0.0014378847560140935,0.0026551499788661,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-IND - OPT-COUPLE tstr_acc,-0.0005056778041883647,-0.0008068972282708604,-0.000204458380105869,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-COUPLE - OPT-COUPLE marg_tv,0.0018983817902641228,0.0013478470947152822,0.0024489164858129634,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,TREE-COUPLE - OPT-COUPLE tstr_acc,-0.00019665604845445217,-0.0004265103822703954,3.31982853614911e-05,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,NSR-COUPLE - OPT-COUPLE marg_tv,0.00018337492166133296,8.321326886315985e-05,0.00028353657445950604,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,NSR-COUPLE - OPT-COUPLE tstr_acc,8.062922689092145e-05,-0.00011512144741832937,0.00027637990120017226,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,AR-COUPLE - OPT-COUPLE marg_tv,0.0008468804970166139,0.0005999632895559175,0.0010937977044773103,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,AR-COUPLE - OPT-COUPLE tstr_acc,-5.088896362832884e-05,-0.00021663799539560285,0.00011486006813894516,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,STAB-COUPLE - OPT-COUPLE marg_tv,0.00044445334092384805,0.00028500656251687106,0.000603900119330825,8.0,equivalent
+B6-A pooled utility,pooled,2.0,,STAB-COUPLE - OPT-COUPLE tstr_acc,6.51817746788741e-05,-0.00013942912294014471,0.0002697926722978929,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OURS-1 - REGEN marg_tv,4.701282324023274e-05,-0.00014806970433673566,0.00024209535081720114,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OURS-1 - REGEN tstr_acc,6.729711601841104e-05,-0.00018095982745762668,0.00031555405949444876,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-IND - REGEN marg_tv,-0.0006382673813406501,-0.000859915631806,-0.0004166191308753002,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-IND - REGEN tstr_acc,-1.1524010457147904e-05,-0.00011942794586886538,9.637992495456957e-05,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-COUPLE - REGEN marg_tv,-0.0005398703618153214,-0.000829263468864622,-0.00025047725476602076,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-COUPLE - REGEN tstr_acc,0.0001193706241251341,-0.0003023780805035227,0.000541119328753791,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,NSR-COUPLE - REGEN marg_tv,-0.0009967248369535343,-0.0014296865434689674,-0.0005637631304381012,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,NSR-COUPLE - REGEN tstr_acc,0.0001377645940605493,-0.00029237131896742873,0.0005679005070885273,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,AR-COUPLE - REGEN marg_tv,-0.0008046964324690605,-0.0011541539702661298,-0.0004552388946719912,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,AR-COUPLE - REGEN tstr_acc,0.00013410191625533308,-0.00039738859042735917,0.0006655924229380253,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OPT-COUPLE - REGEN marg_tv,-0.001038717682185122,-0.001472004886269877,-0.0006054304781003669,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OPT-COUPLE - REGEN tstr_acc,1.0919884788004874e-05,-0.00043435473547963316,0.0004561945050556429,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,STAB-COUPLE - REGEN marg_tv,-0.000845043187803926,-0.0012255794481257005,-0.0004645069274821515,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,STAB-COUPLE - REGEN tstr_acc,6.07756045345742e-05,-0.00033258697182576906,0.00045413818089491746,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,REGEN - OPT-COUPLE marg_tv,0.001038717682185122,0.0006054304781003669,0.001472004886269877,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,REGEN - OPT-COUPLE tstr_acc,-1.0919884788004874e-05,-0.0004561945050556429,0.00043435473547963316,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OURS-1 - OPT-COUPLE marg_tv,0.0010857305054253546,0.0007354918760272599,0.0014359691348234493,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,OURS-1 - OPT-COUPLE tstr_acc,5.6377231230406166e-05,-0.0001694658754254389,0.0002822203378862512,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-IND - OPT-COUPLE marg_tv,0.0004004503008444718,0.0001450272880037158,0.0006558733136852277,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-IND - OPT-COUPLE tstr_acc,-2.244389524515278e-05,-0.00038525414283448385,0.0003403663523441783,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-COUPLE - OPT-COUPLE marg_tv,0.0004988473203698005,0.00027031946732454515,0.0007273751734150559,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,TREE-COUPLE - OPT-COUPLE tstr_acc,0.00010845073933712923,-0.0001576534358578489,0.00037455491453210736,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,NSR-COUPLE - OPT-COUPLE marg_tv,4.1992845231587656e-05,-6.0930540230815094e-05,0.00014491623069399042,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,NSR-COUPLE - OPT-COUPLE tstr_acc,0.00012684470927254443,-1.5785882128142192e-05,0.00026947530067323103,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,AR-COUPLE - OPT-COUPLE marg_tv,0.00023402124971606147,0.0001282133418140235,0.00033982915761809944,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,AR-COUPLE - OPT-COUPLE tstr_acc,0.0001231820314673282,-5.541105980377885e-05,0.00030177512273843525,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,STAB-COUPLE - OPT-COUPLE marg_tv,0.00019367449438119583,0.00010092215800662076,0.0002864268307557709,8.0,equivalent
+B6-A pooled utility,pooled,8.0,,STAB-COUPLE - OPT-COUPLE tstr_acc,4.985571974656933e-05,-7.359228636638108e-05,0.00017330372585951974,8.0,equivalent
+B6-A theory check,adult,2.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9988251495365013,,,6.0,p=2.07e-06
+B6-A theory check,adult,2.0,,"spearman(measured churn, predicted displacement) over coupled methods",1.0,,,6.0,p=0
+B6-A theory check,adult,8.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9999474926493995,,,6.0,p=4.14e-09
+B6-A theory check,adult,8.0,,"spearman(measured churn, predicted displacement) over coupled methods",1.0,,,6.0,p=0
+B6-A theory check,bank-marketing,2.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9987879183396847,,,6.0,p=2.2e-06
+B6-A theory check,bank-marketing,2.0,,"spearman(measured churn, predicted displacement) over coupled methods",1.0,,,6.0,p=0
+B6-A theory check,bank-marketing,8.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9996797612536509,,,6.0,p=1.54e-07
+B6-A theory check,bank-marketing,8.0,,"spearman(measured churn, predicted displacement) over coupled methods",1.0,,,6.0,p=0
+B6-A theory check,census-income,2.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9998141125804111,,,6.0,p=5.18e-08
+B6-A theory check,census-income,2.0,,"spearman(measured churn, predicted displacement) over coupled methods",0.942857142857143,,,6.0,p=0.0048
+B6-A theory check,census-income,8.0,,"pearson(measured churn, predicted displacement) over coupled methods",0.9999998845546977,,,6.0,p=2e-14
+B6-A theory check,census-income,8.0,,"spearman(measured churn, predicted displacement) over coupled methods",1.0,,,6.0,p=0
+B6-A theory check,pooled,,,"pearson(measured churn, predicted displacement) over coupled methods",0.6293357096287754,,,36.0,p=3.93e-05
+B6-A theory check,pooled,,,"spearman(measured churn, predicted displacement) over coupled methods",0.5010254851210889,,,36.0,p=0.00185
+B6-A Pareto,adult,2.0,,Pareto set (mean marginal TV x mean per-update churn),2.0,,,,"OPT-COUPLE, STAB-COUPLE"
+B6-A Pareto,adult,8.0,,Pareto set (mean marginal TV x mean per-update churn),3.0,,,,"NSR-COUPLE, OPT-COUPLE, STAB-COUPLE"
+B6-A Pareto,bank-marketing,2.0,,Pareto set (mean marginal TV x mean per-update churn),2.0,,,,"OPT-COUPLE, STAB-COUPLE"
+B6-A Pareto,bank-marketing,8.0,,Pareto set (mean marginal TV x mean per-update churn),2.0,,,,"OPT-COUPLE, STAB-COUPLE"
+B6-A Pareto,census-income,2.0,,Pareto set (mean marginal TV x mean per-update churn),2.0,,,,"OPT-COUPLE, STAB-COUPLE"
+B6-A Pareto,census-income,8.0,,Pareto set (mean marginal TV x mean per-update churn),3.0,,,,"TREE-IND, AR-COUPLE, STAB-COUPLE"
+"B6-B STAB frontier (adult, eps_total 8)",adult,8.0,,kappa=0: mean per-update churn,0.03048993763809618,0.02974432472551375,0.031157064980933107,3.0,margTV 0.0071; c 2.556; sigma ratio 1.000; pred disp 1.418
+"B6-B STAB frontier (adult, eps_total 8)",adult,8.0,,kappa=0.1: mean per-update churn,0.026311434153166252,0.02576459447700454,0.0267371330586338,3.0,margTV 0.0072; c 2.812; sigma ratio 1.049; pred disp 1.212
+"B6-B STAB frontier (adult, eps_total 8)",adult,8.0,,kappa=0.2: mean per-update churn,0.02509149540603481,0.024630819235789362,0.02574667929260611,3.0,margTV 0.0073; c 3.067; sigma ratio 1.095; pred disp 1.160
+"B6-B STAB frontier (adult, eps_total 8)",adult,8.0,,kappa=0.4: mean per-update churn,0.023992697429597542,0.02361989097330634,0.02443631151946351,3.0,margTV 0.0074; c 3.579; sigma ratio 1.183; pred disp 1.106
+"B6-B STAB frontier (adult, eps_total 8)",adult,8.0,,kappa=1: mean per-update churn,0.022631996519335562,0.02216364241291937,0.02318736723568701,3.0,margTV 0.0077; c 5.112; sigma ratio 1.414; pred disp 1.050
+"B6-C K=30 (bank, eps_total 8)",bank-marketing,8.0,REGEN,mean per-update churn,0.6895748851040823,0.6893819582688195,0.689703605397036,3.0,cum@30 0.688; margTV 0.0091; TSTR 0.8848; c 31.000; eps_m 1.282
+"B6-C K=30 (bank, eps_total 8)",bank-marketing,8.0,OURS-1,mean per-update churn,0.12354844061048437,0.12269132935191325,0.1240212342402123,3.0,cum@30 0.602; margTV 0.0093; TSTR 0.8845; c 31.000; eps_m 1.282
+"B6-C K=30 (bank, eps_total 8)",bank-marketing,8.0,AR-COUPLE,mean per-update churn,0.0260918184275848,0.025709651257096466,0.02637875101378746,3.0,cum@30 0.324; margTV 0.0066; TSTR 0.8850; c 5.908; eps_m 3.037
+"B6-C K=30 (bank, eps_total 8)",bank-marketing,8.0,OPT-COUPLE,mean per-update churn,0.029119049374523778,0.029080033915800288,0.029143626041436197,3.0,cum@30 0.339; margTV 0.0063; TSTR 0.8849; c 3.596; eps_m 3.957
+"B6-C K=30 (bank, eps_total 8)",bank-marketing,8.0,STAB-COUPLE,mean per-update churn,0.022416685099166805,0.022323600973235967,0.022503317850033136,3.0,cum@30 0.297; margTV 0.0066; TSTR 0.8850; c 4.315; eps_m 3.589
+B6-C K=30 contrasts,bank-marketing,8.0,,OURS-1 / REGEN per-update churn,0.1791639320781018,0.17730624928319397,0.18104107828944557,3.0,lower
+B6-C K=30 contrasts,bank-marketing,8.0,,OPT-COUPLE / OURS-1 per-update churn,0.2356920757451642,0.23376841854680677,0.2376315625283723,3.0,lower
+B6-C K=30 contrasts,bank-marketing,8.0,,STAB-COUPLE / AR-COUPLE per-update churn,0.8591916374121544,0.8458016532363329,0.8727935999821335,3.0,lower
+B6-C K=30 contrasts,bank-marketing,8.0,,STAB-COUPLE / OPT-COUPLE per-update churn,0.7698250906289399,0.7645381846305602,0.7751485564429018,3.0,lower
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / OURS-1,7.895873939035122,7.699592414026152,8.097159162290465,3.0,COHORT; higher
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / STAB-COUPLE,36.33379799434302,34.14732574835514,38.66027127343394,3.0,COHORT; higher
+B6-D regimes,adult,8.0,,COHORT tracking error OURS-1 - REGEN,0.0004372047783769992,-0.0012693824529753858,0.0021437920097293842,3.0,equivalent
+B6-D regimes,adult,8.0,,COHORT tracking error STAB-COUPLE - REGEN,0.0011625524034938903,-0.0011567194954038437,0.0034818243023916244,3.0,equivalent
+B6-D regimes,adult,8.0,,COHORT tracking error ORACLE-COUPLE - REGEN,0.0010303212805530722,-0.0015937119926575569,0.003654354553763701,3.0,equivalent
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / OURS-1,8.02556014454979,7.935500087205926,8.11664229424318,3.0,RARE; higher
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / STAB-COUPLE,38.674398366273195,36.08210227880766,41.45293634599776,3.0,RARE; higher
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / OURS-1,7.5363276046763845,7.376051356364511,7.700086539663258,3.0,UNIFORM; higher
+B6-D regimes,adult,8.0,,excess churn ratio REGEN / STAB-COUPLE,31.905929050383687,30.349046408044586,33.542678569903295,3.0,UNIFORM; higher
+B6-D regimes,adult,8.0,ORACLE-COUPLE,mean per-update churn / excess over ORACLE,0.010744845118965304,0.0,0.0,3.0,COHORT: ORACLE 0.0107; excess 0.0000; margTV 0.0065; cohort err 0.0022 (CI cols = excess range)
+B6-D regimes,adult,8.0,OURS-1,mean per-update churn / excess over ORACLE,0.10169341147766142,0.08961431167302229,0.09234765694981188,3.0,COHORT: ORACLE 0.0107; excess 0.0909; margTV 0.0083; cohort err 0.0016 (CI cols = excess range)
+B6-D regimes,adult,8.0,REGEN,mean per-update churn / excess over ORACLE,0.7288093227207192,0.7176080669516034,0.7187546387531033,3.0,COHORT: ORACLE 0.0107; excess 0.7181; margTV 0.0086; cohort err 0.0011 (CI cols = excess range)
+B6-D regimes,adult,8.0,STAB-COUPLE,mean per-update churn / excess over ORACLE,0.030517236966703293,0.019320246717682284,0.020640851739052557,3.0,COHORT: ORACLE 0.0107; excess 0.0198; margTV 0.0074; cohort err 0.0023 (CI cols = excess range)
+B6-D regimes,adult,8.0,ORACLE-COUPLE,mean per-update churn / excess over ORACLE,0.013615540142809563,0.0,0.0,3.0,RARE: ORACLE 0.0136; excess 0.0000; margTV 0.0062 (CI cols = excess range)
+B6-D regimes,adult,8.0,OURS-1,mean per-update churn / excess over ORACLE,0.09796108139465441,0.08374324981444985,0.0848130422542421,3.0,RARE: ORACLE 0.0136; excess 0.0843; margTV 0.0081 (CI cols = excess range)
+B6-D regimes,adult,8.0,REGEN,mean per-update churn / excess over ORACLE,0.6905262798693045,0.6765618201827349,0.6771453433317124,3.0,RARE: ORACLE 0.0136; excess 0.6769; margTV 0.0083 (CI cols = excess range)
+B6-D regimes,adult,8.0,STAB-COUPLE,mean per-update churn / excess over ORACLE,0.031128059444287984,0.016748138100478586,0.018155759731784103,3.0,RARE: ORACLE 0.0136; excess 0.0175; margTV 0.0072 (CI cols = excess range)
+B6-D regimes,adult,8.0,ORACLE-COUPLE,mean per-update churn / excess over ORACLE,0.0044071353620146435,0.0,0.0,3.0,UNIFORM: ORACLE 0.0044; excess 0.0000; margTV 0.0063 (CI cols = excess range)
+B6-D regimes,adult,8.0,OURS-1,mean per-update churn / excess over ORACLE,0.10011602214658029,0.0946382412407545,0.09689299516290023,3.0,UNIFORM: ORACLE 0.0044; excess 0.0957; margTV 0.0082 (CI cols = excess range)
+B6-D regimes,adult,8.0,REGEN,mean per-update churn / excess over ORACLE,0.7256673406188416,0.7207176311007601,0.7221073375476673,3.0,UNIFORM: ORACLE 0.0044; excess 0.7213; margTV 0.0086 (CI cols = excess range)
+B6-D regimes,adult,8.0,STAB-COUPLE,mean per-update churn / excess over ORACLE,0.02701951048891388,0.022158523788805583,0.023381874952012903,3.0,UNIFORM: ORACLE 0.0044; excess 0.0226; margTV 0.0073 (CI cols = excess range)
+B6-E slopes,,,,log-log slope of median count_full_sec vs n,1.3701657625815857,,,6.0,
+B6-E slopes,,,,log-log slope of median count_incremental_sec vs n,0.5080087199912163,,,6.0,
+B6-E slopes,,,,log-log slope of median noise_sec vs n,0.07411459775705641,,,6.0,
+B6-E slopes,,,,log-log slope of median fit_sec vs n,-0.0019775826263215427,,,6.0,
+B6-E slopes,,,,log-log slope of median sample_sec vs n,1.1203393299221889,,,6.0,
+B6-E slopes,,,,log-log slope of median couple_sec vs n,1.2005159542598527,,,6.0,
+B6-E slopes,,,,log-log slope of median metrics_sec vs n,0.29176369673276237,,,6.0,
+B6-E slopes,,,,log-log slope of median count_full_sec vs d,1.6480273549954587,,,3.0,
+B6-E slopes,,,,log-log slope of median count_incremental_sec vs d,0.503256571725504,,,3.0,
+B6-E slopes,,,,log-log slope of median noise_sec vs d,0.6011161628540698,,,3.0,
+B6-E slopes,,,,log-log slope of median fit_sec vs d,1.0873423564413602,,,3.0,
+B6-E slopes,,,,log-log slope of median sample_sec vs d,1.0122184946523516,,,3.0,
+B6-E slopes,,,,log-log slope of median couple_sec vs d,1.2242839252949558,,,3.0,
+B6-E slopes,,,,log-log slope of median metrics_sec vs d,1.4451904416696122,,,3.0,
+B6-E scale,acs,,OURS-1,E-1 n=50000 d=20: churn OURS-1 / STAB / REGEN,0.14572799999999994,,,,STAB 0.05210; REGEN 0.8848; fit 5.71s; couple 0.05s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.20034; margTV 0.0086; TSTR 0.7725; M 1754
+B6-E scale,acs,,OURS-1,E-1 n=100000 d=20: churn OURS-1 / STAB / REGEN,0.07916199999999997,,,,STAB 0.02676; REGEN 0.8408; fit 5.72s; couple 0.11s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.11001; margTV 0.0053; TSTR 0.7759; M 1754
+B6-E scale,acs,,OURS-1,E-1 n=250000 d=20: churn OURS-1 / STAB / REGEN,0.03239519999999993,,,,STAB 0.01070; REGEN 0.7766; fit 7.81s; couple 0.54s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.04550; margTV 0.0028; TSTR 0.7739; M 1754
+B6-E scale,acs,,OURS-1,E-1 n=500000 d=20: churn OURS-1 / STAB / REGEN,0.01612759999999993,,,,STAB 0.00530; REGEN 0.7221; fit 5.74s; couple 1.10s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.02326; margTV 0.0020; TSTR 0.7753; M 1754
+B6-E scale,acs,,OURS-1,E-1 n=1000000 d=20: churn OURS-1 / STAB / REGEN,0.008082099999999929,,,,STAB 0.00269; REGEN 0.6636; fit 5.99s; couple 2.14s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.01205; margTV 0.0015; TSTR 0.7752; M 1754
+B6-E scale,acs,,OURS-1,E-1 n=2000000 d=20: churn OURS-1 / STAB / REGEN,0.00406889999999995,,,,STAB 0.00136; REGEN 0.6028; fit 5.75s; couple 3.56s; proposals/row OURS-1 1.00175; delta/full OURS-1 0.00660; margTV 0.0011; TSTR 0.7758; M 1754
+B6-E scale,acs,,OURS-1,E-2 n=250000 d=10: churn OURS-1 / STAB / REGEN,0.018832399999999937,,,,STAB 0.00634; REGEN 0.5796; fit 2.75s; couple 0.20s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.03036; margTV 0.0042; TSTR 0.7748; M 1157
+B6-E scale,acs,,OURS-1,E-2 n=250000 d=30: churn OURS-1 / STAB / REGEN,0.03978239999999994,,,,STAB 0.01303; REGEN 0.8451; fit 8.59s; couple 0.76s; proposals/row OURS-1 1.25000; delta/full OURS-1 0.05273; margTV 0.0024; TSTR 0.7707; M 1955

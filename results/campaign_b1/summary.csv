@@ -1,0 +1,213 @@
+section,dataset,eps,method,metric,mean,se,k,note
+A1,,,,count[no material extra leak] (24 primary),21.0,,,
+A1,,,,count[inconclusive] (24 primary),3.0,,,
+A1,,,,count[no material extra leak] (8 A-DROP as specified),6.0,,,
+A1,,,,count[inconclusive] (8 A-DROP as specified),2.0,,,
+A2,,,,cases sound (pick <= rigorous + 2SE),66.0,,66.0,
+A2,,,,cases pick > Gaussian reference,3.0,,66.0,
+A2/A3 picks,adult,1.0,REGEN,A-SYN score 1,0.47962499999999997,0.014692376718624356,,"ceil rig 0.551 gauss 0.541; 90%CI [0.453,0.507]"
+A2/A3 picks,adult,1.0,REGEN,A-SYN score 2,0.5070833333333333,0.013229194006970875,,"ceil rig 0.551 gauss 0.541; 90%CI [0.483,0.531]"
+A2/A3 picks,adult,1.0,REGEN,A-DROP-P (primary),0.49320833333333336,0.01290188072470707,,"ceil rig 0.551 gauss 0.541; 90%CI [0.470,0.517]"
+A2/A3 picks,adult,1.0,REGEN,A-DROP as specified,0.49154166666666665,0.012876438251202736,,"ceil rig 0.551 gauss 0.541; 90%CI [0.468,0.515]"
+A2/A3 picks,adult,1.0,OURS-1,A-SYN score 1,0.491125,0.015345060179535965,,"ceil rig 0.551 gauss 0.541; 90%CI [0.463,0.519]"
+A2/A3 picks,adult,1.0,OURS-1,A-SYN score 2,0.5126666666666666,0.009301035386410436,,"ceil rig 0.551 gauss 0.541; 90%CI [0.496,0.530]"
+A2/A3 picks,adult,1.0,OURS-1,A-DROP-P (primary),0.508375,0.0208990122115796,,"ceil rig 0.551 gauss 0.541; 90%CI [0.470,0.547]"
+A2/A3 picks,adult,1.0,OURS-1,A-DROP as specified,0.5089583333333334,0.021080318368821283,,"ceil rig 0.551 gauss 0.541; 90%CI [0.470,0.548]"
+A2/A3 picks,adult,1.0,OURS-0.5,A-SYN score 1,0.4930416666666667,0.0157441506382843,,"ceil rig 0.556 gauss 0.545; 90%CI [0.464,0.522]"
+A2/A3 picks,adult,1.0,OURS-0.5,A-SYN score 2,0.513375,0.012117361091211852,,"ceil rig 0.556 gauss 0.545; 90%CI [0.491,0.536]"
+A2/A3 picks,adult,1.0,OURS-0.5,A-DROP-P (primary),0.4932083333333333,0.016279537494946917,,"ceil rig 0.556 gauss 0.545; 90%CI [0.463,0.523]"
+A2/A3 picks,adult,1.0,OURS-0.5,A-DROP as specified,0.492375,0.01595857508761858,,"ceil rig 0.556 gauss 0.545; 90%CI [0.463,0.522]"
+A2/A3 picks,adult,4.0,REGEN,A-SYN score 1,0.4839166666666667,0.01969483622866853,,"ceil rig 0.693 gauss 0.650; 90%CI [0.448,0.520]"
+A2/A3 picks,adult,4.0,REGEN,A-SYN score 2,0.5272083333333334,0.014707546406396158,,"ceil rig 0.693 gauss 0.650; 90%CI [0.500,0.554]"
+A2/A3 picks,adult,4.0,REGEN,A-DROP-P (primary),0.47041666666666665,0.01785367911733297,,"ceil rig 0.693 gauss 0.650; 90%CI [0.438,0.503]"
+A2/A3 picks,adult,4.0,REGEN,A-DROP as specified,0.4690833333333333,0.017634163846576376,,"ceil rig 0.693 gauss 0.650; 90%CI [0.437,0.501]"
+A2/A3 picks,adult,4.0,OURS-1,A-SYN score 1,0.5094166666666666,0.015933915416300768,,"ceil rig 0.693 gauss 0.650; 90%CI [0.480,0.539]"
+A2/A3 picks,adult,4.0,OURS-1,A-SYN score 2,0.5368333333333333,0.011913914471100226,,"ceil rig 0.693 gauss 0.650; 90%CI [0.515,0.559]"
+A2/A3 picks,adult,4.0,OURS-1,A-DROP-P (primary),0.5221666666666666,0.014776733463517972,,"ceil rig 0.693 gauss 0.650; 90%CI [0.495,0.549]"
+A2/A3 picks,adult,4.0,OURS-1,A-DROP as specified,0.5146666666666666,0.015882574502879124,,"ceil rig 0.693 gauss 0.650; 90%CI [0.486,0.544]"
+A2/A3 picks,adult,4.0,OURS-0.5,A-SYN score 1,0.5176666666666667,0.014868663709083855,,"ceil rig 0.713 gauss 0.665; 90%CI [0.490,0.545]"
+A2/A3 picks,adult,4.0,OURS-0.5,A-SYN score 2,0.5397916666666667,0.013394715479538098,,"ceil rig 0.713 gauss 0.665; 90%CI [0.515,0.564]"
+A2/A3 picks,adult,4.0,OURS-0.5,A-DROP-P (primary),0.5140833333333333,0.012055971575003148,,"ceil rig 0.713 gauss 0.665; 90%CI [0.492,0.536]"
+A2/A3 picks,adult,4.0,OURS-0.5,A-DROP as specified,0.5165,0.009790080643812163,,"ceil rig 0.713 gauss 0.665; 90%CI [0.499,0.534]"
+A2/A3 picks,bank-marketing,1.0,REGEN,A-SYN score 1,0.5006250000000001,0.016096407322868777,,"ceil rig 0.551 gauss 0.541; 90%CI [0.471,0.530]"
+A2/A3 picks,bank-marketing,1.0,REGEN,A-SYN score 2,0.4932083333333333,0.017754330240365324,,"ceil rig 0.551 gauss 0.541; 90%CI [0.461,0.526]"
+A2/A3 picks,bank-marketing,1.0,REGEN,A-DROP-P (primary),0.4994583333333334,0.01393077711134328,,"ceil rig 0.551 gauss 0.541; 90%CI [0.474,0.525]"
+A2/A3 picks,bank-marketing,1.0,REGEN,A-DROP as specified,0.5010416666666667,0.014398062551847508,,"ceil rig 0.551 gauss 0.541; 90%CI [0.475,0.527]"
+A2/A3 picks,bank-marketing,1.0,OURS-1,A-SYN score 1,0.5012083333333333,0.021582855171308528,,"ceil rig 0.551 gauss 0.541; 90%CI [0.462,0.541]"
+A2/A3 picks,bank-marketing,1.0,OURS-1,A-SYN score 2,0.50125,0.016538978464281734,,"ceil rig 0.551 gauss 0.541; 90%CI [0.471,0.532]"
+A2/A3 picks,bank-marketing,1.0,OURS-1,A-DROP-P (primary),0.496875,0.020947764436248167,,"ceil rig 0.551 gauss 0.541; 90%CI [0.458,0.535]"
+A2/A3 picks,bank-marketing,1.0,OURS-1,A-DROP as specified,0.49887499999999996,0.021387630735001717,,"ceil rig 0.551 gauss 0.541; 90%CI [0.460,0.538]"
+A2/A3 picks,bank-marketing,1.0,OURS-0.5,A-SYN score 1,0.5032916666666667,0.020688426604514178,,"ceil rig 0.556 gauss 0.545; 90%CI [0.465,0.541]"
+A2/A3 picks,bank-marketing,1.0,OURS-0.5,A-SYN score 2,0.48875,0.010195239145531018,,"ceil rig 0.556 gauss 0.545; 90%CI [0.470,0.507]"
+A2/A3 picks,bank-marketing,1.0,OURS-0.5,A-DROP-P (primary),0.4862916666666667,0.017426925252764243,,"ceil rig 0.556 gauss 0.545; 90%CI [0.454,0.518]"
+A2/A3 picks,bank-marketing,1.0,OURS-0.5,A-DROP as specified,0.49187499999999995,0.017647007099446107,,"ceil rig 0.556 gauss 0.545; 90%CI [0.460,0.524]"
+A2/A3 picks,bank-marketing,4.0,REGEN,A-SYN score 1,0.5172083333333333,0.016592200542036625,,"ceil rig 0.693 gauss 0.650; 90%CI [0.487,0.548]"
+A2/A3 picks,bank-marketing,4.0,REGEN,A-SYN score 2,0.5035000000000001,0.014664483212893476,,"ceil rig 0.693 gauss 0.650; 90%CI [0.477,0.530]"
+A2/A3 picks,bank-marketing,4.0,REGEN,A-DROP-P (primary),0.5029583333333333,0.01874850302666164,,"ceil rig 0.693 gauss 0.650; 90%CI [0.469,0.537]"
+A2/A3 picks,bank-marketing,4.0,REGEN,A-DROP as specified,0.5045416666666667,0.019301903131716647,,"ceil rig 0.693 gauss 0.650; 90%CI [0.469,0.540]"
+A2/A3 picks,bank-marketing,4.0,OURS-1,A-SYN score 1,0.5247916666666667,0.014401009748976746,,"ceil rig 0.693 gauss 0.650; 90%CI [0.498,0.551]"
+A2/A3 picks,bank-marketing,4.0,OURS-1,A-SYN score 2,0.49870833333333325,0.014355690197597002,,"ceil rig 0.693 gauss 0.650; 90%CI [0.472,0.525]"
+A2/A3 picks,bank-marketing,4.0,OURS-1,A-DROP-P (primary),0.529125,0.013575697979009557,,"ceil rig 0.693 gauss 0.650; 90%CI [0.504,0.554]"
+A2/A3 picks,bank-marketing,4.0,OURS-1,A-DROP as specified,0.5250416666666665,0.017481300635638655,,"ceil rig 0.693 gauss 0.650; 90%CI [0.493,0.557]"
+A2/A3 picks,bank-marketing,4.0,OURS-0.5,A-SYN score 1,0.5240416666666666,0.01459167089705293,,"ceil rig 0.713 gauss 0.665; 90%CI [0.497,0.551]"
+A2/A3 picks,bank-marketing,4.0,OURS-0.5,A-SYN score 2,0.5087499999999999,0.01695195644049659,,"ceil rig 0.713 gauss 0.665; 90%CI [0.478,0.540]"
+A2/A3 picks,bank-marketing,4.0,OURS-0.5,A-DROP-P (primary),0.5172083333333333,0.015358128352161974,,"ceil rig 0.713 gauss 0.665; 90%CI [0.489,0.545]"
+A2/A3 picks,bank-marketing,4.0,OURS-0.5,A-DROP as specified,0.5224583333333335,0.016961790984299435,,"ceil rig 0.713 gauss 0.665; 90%CI [0.491,0.554]"
+A2/A3 picks,census-income,1.0,REGEN,A-SYN score 1,0.45249999999999996,0.07346342627457557,,"ceil rig 0.551 gauss 0.541; 90%CI [0.296,0.609]"
+A2/A3 picks,census-income,1.0,REGEN,A-SYN score 2,0.48624999999999996,0.08947328511907897,,"ceil rig 0.551 gauss 0.541; 90%CI [0.296,0.677]"
+A2/A3 picks,census-income,1.0,REGEN,A-MARG-W,0.5574999999999999,0.07681145747868609,,"ceil rig 0.551 gauss 0.541; 90%CI [0.394,0.721]; ABOVE GAUSS"
+A2/A3 picks,census-income,1.0,OURS-1,A-SYN score 1,0.5625,0.09642030387838445,,"ceil rig 0.551 gauss 0.541; 90%CI [0.357,0.768]; ABOVE GAUSS"
+A2/A3 picks,census-income,1.0,OURS-1,A-SYN score 2,0.49749999999999994,0.0909283715349615,,"ceil rig 0.551 gauss 0.541; 90%CI [0.304,0.691]"
+A2/A3 picks,census-income,1.0,OURS-1,A-MARG-W,0.5574999999999999,0.07681145747868609,,"ceil rig 0.551 gauss 0.541; 90%CI [0.394,0.721]; ABOVE GAUSS"
+A2/A3 picks,census-income,1.0,SUBTRACT,A-SYN score 1,0.86,0.012747548783981972,,"ceil rig 1.000 gauss 1.000; 90%CI [0.833,0.887]"
+A2/A3 picks,census-income,1.0,SUBTRACT,A-SYN score 2,0.74,0.030784025890061878,,"ceil rig 1.000 gauss 1.000; 90%CI [0.674,0.806]"
+A2/A3 picks,census-income,1.0,SUBTRACT,A-MARG-W,1.0,0.0,,"ceil rig 1.000 gauss 1.000; 90%CI [1.000,1.000]"
+A2/A3 picks,census-income,4.0,REGEN,A-SYN score 1,0.5287499999999999,0.03184434800714249,,"ceil rig 0.693 gauss 0.650; 90%CI [0.461,0.597]"
+A2/A3 picks,census-income,4.0,REGEN,A-SYN score 2,0.51625,0.09627029006915891,,"ceil rig 0.693 gauss 0.650; 90%CI [0.311,0.721]"
+A2/A3 picks,census-income,4.0,REGEN,A-MARG-W,0.63625,0.050636572751322745,,"ceil rig 0.693 gauss 0.650; 90%CI [0.528,0.744]"
+A2/A3 picks,census-income,4.0,OURS-1,A-SYN score 1,0.52125,0.035333235062756416,,"ceil rig 0.693 gauss 0.650; 90%CI [0.446,0.597]"
+A2/A3 picks,census-income,4.0,OURS-1,A-SYN score 2,0.525,0.10250762166785454,,"ceil rig 0.693 gauss 0.650; 90%CI [0.306,0.744]"
+A2/A3 picks,census-income,4.0,OURS-1,A-MARG-W,0.63625,0.050636572751322745,,"ceil rig 0.693 gauss 0.650; 90%CI [0.528,0.744]"
+A2/A3 picks,census-income,4.0,SUBTRACT,A-SYN score 1,0.88375,0.05908151149048236,,"ceil rig 1.000 gauss 1.000; 90%CI [0.758,1.010]"
+A2/A3 picks,census-income,4.0,SUBTRACT,A-SYN score 2,0.6962499999999999,0.07053367989832941,,"ceil rig 1.000 gauss 1.000; 90%CI [0.546,0.847]"
+A2/A3 picks,census-income,4.0,SUBTRACT,A-MARG-W,0.99875,0.0012499999999999957,,"ceil rig 1.000 gauss 1.000; 90%CI [0.996,1.001]"
+Stage1 trials,adult,1.0,REGEN,churn_multiset,0.7625325245907234,0.0012165752535998043,10.0,
+Stage1 trials,adult,1.0,REGEN,frac_edges_shared,0.9154761904761906,0.007413310195345009,10.0,
+Stage1 trials,adult,1.0,REGEN,n_dropped,29794.43333333333,47.53524488390532,10.0,
+Stage1 trials,adult,1.0,REGEN,eps_del,1.0000000000000007,7.401486830834377e-17,10.0,
+Stage1 trials,adult,1.0,REGEN,eps_rem,1.426409599884625,0.0,10.0,
+Stage1 trials,adult,1.0,REGEN,fit_sec,3.5042868933291174,0.03382652296833702,10.0,
+Stage1 trials,adult,1.0,OURS-1,churn_multiset,0.17530263865073065,0.006982977415132253,10.0,
+Stage1 trials,adult,1.0,OURS-1,frac_edges_shared,0.9154761904761906,0.007413310195345009,10.0,
+Stage1 trials,adult,1.0,OURS-1,n_dropped,6849.6,272.8458765414625,10.0,
+Stage1 trials,adult,1.0,OURS-1,eps_del,1.0000000000000007,7.401486830834377e-17,10.0,
+Stage1 trials,adult,1.0,OURS-1,eps_rem,1.426409599884625,0.0,10.0,
+Stage1 trials,adult,1.0,OURS-1,fit_sec,0.0,0.0,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,churn_multiset,0.13689290985249827,0.006757633685708059,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,frac_edges_shared,0.9178571428571429,0.009792827523216722,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,n_dropped,5348.816666666667,264.04102100167114,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,eps_del,1.1037273821939415,0.0005060698675219297,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,eps_rem,1.2611524993468108,0.0008953072669297605,10.0,
+Stage1 trials,adult,1.0,OURS-0.5,fit_sec,3.4654835866570166,0.0363966012336156,10.0,
+Stage1 trials,adult,4.0,REGEN,churn_multiset,0.7582785214001143,0.0007187994260969037,10.0,
+Stage1 trials,adult,4.0,REGEN,frac_edges_shared,0.9464285714285715,0.009263982166610129,10.0,
+Stage1 trials,adult,4.0,REGEN,n_dropped,29628.216666666667,28.08564997588448,10.0,
+Stage1 trials,adult,4.0,REGEN,eps_del,4.000000000000002,2.9605947323337506e-16,10.0,
+Stage1 trials,adult,4.0,REGEN,eps_rem,5.8312147493058415,2.9605947323337506e-16,10.0,
+Stage1 trials,adult,4.0,REGEN,fit_sec,3.393723236664664,0.026353321311323424,10.0,
+Stage1 trials,adult,4.0,OURS-1,churn_multiset,0.0858487105332753,0.008794878900110258,10.0,
+Stage1 trials,adult,4.0,OURS-1,frac_edges_shared,0.9464285714285715,0.009263982166610129,10.0,
+Stage1 trials,adult,4.0,OURS-1,n_dropped,3354.3666666666663,343.6423032640082,10.0,
+Stage1 trials,adult,4.0,OURS-1,eps_del,4.000000000000002,2.9605947323337506e-16,10.0,
+Stage1 trials,adult,4.0,OURS-1,eps_rem,5.8312147493058415,2.9605947323337506e-16,10.0,
+Stage1 trials,adult,4.0,OURS-1,fit_sec,0.0,0.0,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,churn_multiset,0.09208447435995867,0.013034876674161113,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,frac_edges_shared,0.9404761904761905,0.010347940325718502,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,n_dropped,3598.0166666666664,509.3117362894971,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,eps_del,4.443828307404795,0.002272458221129245,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,eps_rem,5.104153921637263,0.00408383275564945,10.0,
+Stage1 trials,adult,4.0,OURS-0.5,fit_sec,3.372498718303784,0.03185584392698476,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,churn_multiset,0.7127571333775713,0.0008142316303441459,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,frac_edges_shared,0.9072916666666666,0.011029430676575405,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,n_dropped,25779.000000000004,29.449129606287343,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,eps_del,1.0000000000000007,7.401486830834377e-17,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,eps_rem,1.426409599884625,0.0,10.0,
+Stage1 trials,bank-marketing,1.0,REGEN,fit_sec,3.8198628566732316,0.04237172356230776,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,churn_multiset,0.11809518543095184,0.0023564683931840444,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,frac_edges_shared,0.9072916666666666,0.011029430676575405,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,n_dropped,4271.266666666667,85.22874884468052,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,eps_del,1.0000000000000007,7.401486830834377e-17,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,eps_rem,1.426409599884625,0.0,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-1,fit_sec,0.0,0.0,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,churn_multiset,0.08644658261446579,0.002089999094045975,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,frac_edges_shared,0.9177083333333332,0.011138204814128779,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,n_dropped,3126.5999999999995,75.59108723345497,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,eps_del,1.1037203843535985,0.0005761007955013777,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,eps_rem,1.2611679585714293,0.001016942302675817,10.0,
+Stage1 trials,bank-marketing,1.0,OURS-0.5,fit_sec,3.7982701733242727,0.045117375607373465,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,churn_multiset,0.7060914804984149,0.0004053911999791899,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,frac_edges_shared,0.9510416666666666,0.004922724610679806,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,n_dropped,25537.916666666664,14.662188920847415,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,eps_del,4.000000000000002,2.9605947323337506e-16,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,eps_rem,5.8312147493058415,2.9605947323337506e-16,10.0,
+Stage1 trials,bank-marketing,4.0,REGEN,fit_sec,3.81611518500916,0.01862979245177081,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,churn_multiset,0.03297896851728964,0.00026237916572958774,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,frac_edges_shared,0.9510416666666666,0.004922724610679806,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,n_dropped,1192.7833333333333,9.489729666107602,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,eps_del,4.000000000000002,2.9605947323337506e-16,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,eps_rem,5.8312147493058415,2.9605947323337506e-16,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-1,fit_sec,0.0,0.0,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,churn_multiset,0.02376778736267782,0.00032644756338624136,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,frac_edges_shared,0.9604166666666666,0.004861111111111108,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,n_dropped,859.6333333333332,11.806955472553632,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,eps_del,4.448211965411161,0.0010666256119611882,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,eps_rem,5.096297000939101,0.001920889707779649,10.0,
+Stage1 trials,bank-marketing,4.0,OURS-0.5,fit_sec,3.7892025283498993,0.01453798855309769,10.0,
+A4 census,census-income,1.0,,churn ratio REGEN/OURS-1 (per-seed),6.0830294946920755,0.2589309181722219,5.0,
+A4 census,census-income,1.0,REGEN,churn_multiset,0.8797057988205224,0.00037355861537283284,5.0,
+A4 census,census-income,1.0,REGEN,pick_syn1,0.45249999999999996,0.07346342627457557,5.0,
+A4 census,census-income,1.0,REGEN,pick_syn2,0.48624999999999996,0.08947328511907897,5.0,
+A4 census,census-income,1.0,REGEN,pick_marg_w,0.5574999999999999,0.07681145747868609,5.0,
+A4 census,census-income,1.0,REGEN,tstr_acc,0.9430643032560937,2.137842506654902e-05,5.0,
+A4 census,census-income,1.0,REGEN,marg_tv,0.04235920439918396,6.378446875497091e-05,5.0,
+A4 census,census-income,1.0,REGEN,fit_sec,11.557759235054254,0.836674940527218,5.0,
+A4 census,census-income,1.0,REGEN,frac_edges_shared,0.8625,0.010458250331675963,5.0,
+A4 census,census-income,1.0,OURS-1,churn_multiset,0.1456419048732813,0.006034664924169117,5.0,
+A4 census,census-income,1.0,OURS-1,pick_syn1,0.5625,0.09642030387838445,5.0,
+A4 census,census-income,1.0,OURS-1,pick_syn2,0.49749999999999994,0.0909283715349615,5.0,
+A4 census,census-income,1.0,OURS-1,pick_marg_w,0.5574999999999999,0.07681145747868609,5.0,
+A4 census,census-income,1.0,OURS-1,tstr_acc,0.943062632607715,2.8468505250771396e-05,5.0,
+A4 census,census-income,1.0,OURS-1,marg_tv,0.04241625763750621,5.7722724266487476e-05,5.0,
+A4 census,census-income,1.0,OURS-1,fit_sec,0.0,0.0,5.0,
+A4 census,census-income,1.0,OURS-1,frac_edges_shared,0.8625,0.010458250331675963,5.0,
+A4 census,census-income,1.0,SUBTRACT,churn_multiset,1.4618173313052374e-05,1.953435577073911e-06,5.0,
+A4 census,census-income,1.0,SUBTRACT,pick_syn1,0.86,0.012747548783981972,5.0,
+A4 census,census-income,1.0,SUBTRACT,pick_syn2,0.74,0.030784025890061878,5.0,
+A4 census,census-income,1.0,SUBTRACT,pick_marg_w,1.0,0.0,5.0,
+A4 census,census-income,1.0,SUBTRACT,fit_sec,11.665142804966308,0.8962350492522668,5.0,
+A4 census,census-income,1.0,SUBTRACT,frac_edges_shared,1.0,0.0,5.0,
+A4 census,census-income,4.0,,churn ratio REGEN/OURS-1 (per-seed),8.346754288679751,0.5482980738198027,5.0,
+A4 census,census-income,4.0,REGEN,churn_multiset,0.8777446664550513,0.00039009905150805827,5.0,
+A4 census,census-income,4.0,REGEN,pick_syn1,0.5287499999999999,0.03184434800714249,5.0,
+A4 census,census-income,4.0,REGEN,pick_syn2,0.51625,0.09627029006915891,5.0,
+A4 census,census-income,4.0,REGEN,pick_marg_w,0.63625,0.050636572751322745,5.0,
+A4 census,census-income,4.0,REGEN,tstr_acc,0.9433850677447918,3.894349098999411e-05,5.0,
+A4 census,census-income,4.0,REGEN,marg_tv,0.042282309171895655,4.4592027997297896e-05,5.0,
+A4 census,census-income,4.0,REGEN,fit_sec,13.21211186500732,0.12142854195341561,5.0,
+A4 census,census-income,4.0,REGEN,frac_edges_shared,0.9112500000000001,0.0060595998217704075,5.0,
+A4 census,census-income,4.0,OURS-1,churn_multiset,0.10728883004494039,0.008142318895962586,5.0,
+A4 census,census-income,4.0,OURS-1,pick_syn1,0.52125,0.035333235062756416,5.0,
+A4 census,census-income,4.0,OURS-1,pick_syn2,0.525,0.10250762166785454,5.0,
+A4 census,census-income,4.0,OURS-1,pick_marg_w,0.63625,0.050636572751322745,5.0,
+A4 census,census-income,4.0,OURS-1,tstr_acc,0.9433508194530298,3.4202420080483666e-05,5.0,
+A4 census,census-income,4.0,OURS-1,marg_tv,0.04222171561977224,6.734779547760663e-05,5.0,
+A4 census,census-income,4.0,OURS-1,fit_sec,0.0,0.0,5.0,
+A4 census,census-income,4.0,OURS-1,frac_edges_shared,0.9112500000000001,0.0060595998217704075,5.0,
+A4 census,census-income,4.0,SUBTRACT,churn_multiset,2.10919357802708e-05,3.2587012660089438e-06,5.0,
+A4 census,census-income,4.0,SUBTRACT,pick_syn1,0.88375,0.05908151149048236,5.0,
+A4 census,census-income,4.0,SUBTRACT,pick_syn2,0.6962499999999999,0.07053367989832941,5.0,
+A4 census,census-income,4.0,SUBTRACT,pick_marg_w,0.99875,0.0012499999999999957,5.0,
+A4 census,census-income,4.0,SUBTRACT,fit_sec,13.191090935037938,0.1316533833752432,5.0,
+A4 census,census-income,4.0,SUBTRACT,frac_edges_shared,1.0,0.0,5.0,
+A4 census TOST,census-income,1.0,,OURS-1 - REGEN tstr_acc,-1.6706483787043425e-06,1.3312876898674967e-05,5.0,"90%CI [-0.0000,+0.0000] margin 0.01 equivalent=True"
+A4 census TOST,census-income,1.0,,OURS-1 - REGEN marg_tv,5.7053238322256336e-05,7.85980883211378e-05,5.0,"90%CI [-0.0001,+0.0002] margin 0.005 equivalent=True"
+A4 census TOST,census-income,4.0,,OURS-1 - REGEN tstr_acc,-3.4248291762017935e-05,6.0009773479004655e-05,5.0,"90%CI [-0.0002,+0.0001] margin 0.01 equivalent=True"
+A4 census TOST,census-income,4.0,,OURS-1 - REGEN marg_tv,-6.059355212341272e-05,6.905872628334964e-05,5.0,"90%CI [-0.0002,+0.0001] margin 0.005 equivalent=True"
+A5 iters,adult,1.0,REGEN,churn_multiset 1000-300,-0.018384391608868806,0.0004918497958658292,3.0,"300: 0.7669, 1000: 0.7485; 90%CI [-0.0198,-0.0169]"
+A5 iters,adult,1.0,REGEN,tstr_acc 1000-300,0.0006028138897419266,0.0002601107045195577,3.0,"300: 0.7902, 1000: 0.7908; 90%CI [-0.0002,+0.0014]"
+A5 iters,adult,1.0,REGEN,marg_tv 1000-300,-0.001711235891594889,6.441405147951573e-05,3.0,"300: 0.0377, 1000: 0.0359; 90%CI [-0.0019,-0.0015]"
+A5 iters,adult,1.0,OURS-1,churn_multiset 1000-300,0.05861677714363713,0.0010572410869126021,3.0,"300: 0.1948, 1000: 0.2534; 90%CI [+0.0555,+0.0617]"
+A5 iters,adult,1.0,OURS-1,tstr_acc 1000-300,1.1373846976248103e-05,0.00011874644861766707,3.0,"300: 0.7905, 1000: 0.7905; 90%CI [-0.0003,+0.0004]"
+A5 iters,adult,1.0,OURS-1,marg_tv 1000-300,-0.0017451992594140764,7.165096881383907e-05,3.0,"300: 0.0377, 1000: 0.0360; 90%CI [-0.0020,-0.0015]"
+A5 iters,adult,1.0,,ratio REGEN/OURS-1 1000-300,-1.0091337592684384,0.12854443419784967,3.0,"300: 3.99, 1000: 2.98; 90%CI [-1.384,-0.634]"
+A5 iters,adult,1.0,,"max clique TV vs 4000-it reference, 300 it",0.05358004829031283,0.0003659737028931866,3.0,
+A5 iters,adult,1.0,,"max clique TV vs 4000-it reference, 1000 it",0.016465380756755868,0.0003819455770444957,3.0,
+A5 iters,adult,4.0,REGEN,churn_multiset 1000-300,-0.02197027216861887,9.427131809832531e-05,3.0,"300: 0.7647, 1000: 0.7428; 90%CI [-0.0222,-0.0217]"
+A5 iters,adult,4.0,REGEN,tstr_acc 1000-300,0.0010236462278636245,0.0005651554576860474,3.0,"300: 0.7920, 1000: 0.7930; 90%CI [-0.0006,+0.0027]"
+A5 iters,adult,4.0,REGEN,marg_tv 1000-300,-0.0028927407572294436,0.00016443934896030803,3.0,"300: 0.0357, 1000: 0.0328; 90%CI [-0.0034,-0.0024]"
+A5 iters,adult,4.0,OURS-1,churn_multiset 1000-300,0.01853795033228404,0.0020470289746435492,3.0,"300: 0.1354, 1000: 0.1539; 90%CI [+0.0126,+0.0245]"
+A5 iters,adult,4.0,OURS-1,tstr_acc 1000-300,0.0005231969609080048,0.0008726787459295771,3.0,"300: 0.7926, 1000: 0.7931; 90%CI [-0.0020,+0.0031]"
+A5 iters,adult,4.0,OURS-1,marg_tv 1000-300,-0.0029446629236872294,7.775487379395016e-05,3.0,"300: 0.0359, 1000: 0.0329; 90%CI [-0.0032,-0.0027]"
+A5 iters,adult,4.0,,ratio REGEN/OURS-1 1000-300,-0.9242786174743536,0.26709633717214537,3.0,"300: 5.86, 1000: 4.93; 90%CI [-1.704,-0.144]"
+A5 iters,adult,4.0,,"max clique TV vs 4000-it reference, 300 it",0.05085732754752279,0.00017681981027145737,3.0,
+A5 iters,adult,4.0,,"max clique TV vs 4000-it reference, 1000 it",0.014947405566214498,0.0004500742653144655,3.0,
